@@ -1,5 +1,461 @@
 [
   {
+    "slug": "ucretsiz-web-sitesi-mi-profesyonel-site-mi",
+    "relatedService": "web",
+    "locales": [
+      "tr"
+    ],
+    "date": "2026-12-01",
+    "readMin": 7,
+    "category": {
+      "tr": "Web tasarım",
+      "en": "Web design"
+    },
+    "title": {
+      "tr": "Ücretsiz Web Sitesi mi Profesyonel Site mi? İki Yıllık Maliyet ve Karar Rehberi",
+      "en": "Free Website Builder or Professional Website?"
+    },
+    "excerpt": {
+      "tr": "Wix, WordPress.com gibi ücretsiz platformlar ne zaman yeter, ne zaman profesyonel site gerekir? Gizli maliyetler, iki yıllık karşılaştırma ve platform bağımlılığından korunmanın yolları.",
+      "en": "When a free website builder is enough and when you need a professional site."
+    },
+    "answer": {
+      "tr": "Fikir testi, kısa süreli etkinlik ya da hobi projesi için ücretsiz platform yeterlidir. Müşteri verisi topluyorsanız, Google'dan müşteri bekliyorsanız veya güven gerektiren bir sektördeyseniz profesyonel site iki yıllık hesapta genellikle daha ucuza gelir; çünkü sonradan platformdan taşınmak hem para hem arama sıralaması kaybettirir. Profesyonel sitede alan adının ve kaynak kodun size ait olduğundan emin olun.",
+      "en": "A free builder is fine for testing; a professional site pays off when you collect customer data, rely on search traffic or need trust."
+    },
+    "body": {
+      "tr": [
+        {
+          "type": "p",
+          "text": "İlk siteyi kurarken herkes aynı soruyu sorar: Wix, WordPress.com gibi ücretsiz bir platform mu, yoksa profesyonel bir site mi? Doğru cevap bugünkü bütçenize değil, iki yıl sonra sitenin ne iş yapmasını beklediğinize bağlı."
+        },
+        {
+          "type": "h2",
+          "text": "Kısa cevap"
+        },
+        {
+          "type": "p",
+          "text": "Fikrinizi test ediyorsanız, kısa süreli bir etkinlik ya da hobi projesi için ücretsiz platform yeterlidir. Randevu ya da form ile müşteri verisi topluyorsanız, Google'dan müşteri bekliyorsanız veya güven gerektiren bir sektördeyseniz (klinik, hukuk, danışmanlık) profesyonel site baştan daha ucuza gelir. Çünkü sonradan taşımak hem para hem Google sıralaması kaybettirir."
+        },
+        {
+          "type": "h2",
+          "text": "\"Ücretsiz\" platformun gerçek maliyeti"
+        },
+        {
+          "type": "p",
+          "text": "Ücretsiz planlar başlamak için iyidir ama şu sınırlarla gelir:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Alt alan adı: adresiniz isminiz.wixsite.com gibi görünür. Kendi alan adınız için ücretli plana geçmeniz gerekir.",
+            "Platform reklamları: sitenizde platformun reklamı ya da logosu görünür.",
+            "Özellik kilitleri: online randevu, ödeme ve e-ticaret çoğunlukla ücretli paketlerdedir.",
+            "Kurumsal e-posta yok: info@isminiz.com için ayrıca ödersiniz.",
+            "Sınırlı SEO ve hız kontrolü: teknik ayarların bir kısmı platformun elindedir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "İş büyüyünce ücretli plana geçmek kaçınılmaz olur. Asıl maliyet o noktada başlar: platformu terk etmek isterseniz içeriği taşımak, adresleri yönlendirmek ve Google'daki yerinizi korumak ayrı bir iştir."
+        },
+        {
+          "type": "p",
+          "text": "Örnek senaryo: Bir kuaför ücretsiz planla başlıyor. Altı ay sonra online randevu istiyor, bu özellik aylık abonelik gerektiriyor. Yıl sonunda kendi alan adına geçiyor, ama Google bir süre daha eski .wixsite.com adresini göstermeye devam ediyor ve eski adrese gelen müşteriler kayboluyor."
+        },
+        {
+          "type": "h2",
+          "text": "Profesyonel site size ne kazandırır?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Sahiplik: alan adı, kod ve içerik sizindir. Platform fiyat ya da kural değiştirse bile siteniz yerinde kalır.",
+            "Özgün tasarım: rakiplerinizle aynı şablonu kullanmazsınız.",
+            "Büyüme payı: randevu, ödeme, üyelik ya da CRM bağlantısı sonradan eklenebilir.",
+            "Güven: kendi alan adınız, kendi e-postanız ve reklamsız bir sayfa.",
+            "Arama ve yapay zekâ görünürlüğü: hız, yapısal veri ve teknik SEO tamamen sizin kontrolünüzde. ChatGPT ve Google'ın sitenizi doğru okuması bunlara bağlı."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Ne zaman ücretsiz platform yeterli?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Fikir doğrulama: talep olup olmadığını test ediyorsunuz, yatırım kararı vermediniz.",
+            "Kısa süreli sayfa: bir aylık kampanya, etkinlik ya da açılış.",
+            "Hobi ve kişisel projeler: gelir beklentisi olmayan blog ya da portföy."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bu durumlarda bile ilk düzenli müşterileri almaya başladığınızda geçişi planlayın."
+        },
+        {
+          "type": "h2",
+          "text": "Ne zaman profesyonel site gerekir?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Müşteri verisi topluyorsanız: randevu, form ya da üyelik. KVKK aydınlatma metni ve veri güvenliği sizin sorumluluğunuzdadır.",
+            "Online satış yapacaksanız: ödeme, stok ve kargo entegrasyonu platform sınırlarına takılır.",
+            "Güven kritikse: klinik, hukuk bürosu, danışmanlık gibi sektörlerde alt alan adı ve reklam imaj kaybettirir.",
+            "Google'dan müşteri bekliyorsanız: organik trafik hedefi teknik SEO kontrolü ister.",
+            "Büyüme planınız varsa: yeni hizmet, yeni dil ya da yeni şehir ekleyecekseniz altyapı buna hazır olmalı."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "İki yıllık maliyet karşılaştırması"
+        },
+        {
+          "type": "p",
+          "text": "Ücretsiz platformla başlarsanız: ilk aylar ücretsizdir. Kendi alan adı, randevu ya da ödeme gibi ihtiyaçlar çıktıkça aylık abonelik başlar. İki yılın sonunda platformdan çıkmak isterseniz yeni site maliyeti ve taşıma işi eklenir."
+        },
+        {
+          "type": "p",
+          "text": "Profesyonel siteyle başlarsanız: başlangıçta bir kerelik bir maliyet vardır, sonra yalnızca alan adı, barındırma ve bakım. WoodstoneStudio başlangıç fiyatları:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Tek sayfalık tanıtım sitesi: 15.000–25.000 ₺",
+            "Salon ya da klinik sitesi + online randevu: 20.000–35.000 ₺",
+            "Kurumsal web sitesi: 30.000–50.000 ₺",
+            "E-ticaret sitesi: 50.000–100.000 ₺",
+            "Aylık bakım ve destek: 2.500–6.000 ₺"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fiyatı sayfa sayısı, özel özellikler (randevu, üyelik, ödeme), içerik üretimi ve entegrasyonlar belirler. Ödeme %50 başlangıçta, %50 yayında. Kendi projenizi [fiyat hesaplama aracımızla](/fiyat-hesaplama) hesaplayabilirsiniz; yıllık giderlerin dökümü [bu yazıda](/blog/web-sitesi-yillik-ucretleri)."
+        },
+        {
+          "type": "h2",
+          "text": "Platform bağımlılığı ve kendinizi korumanın yolu"
+        },
+        {
+          "type": "p",
+          "text": "Ücretli ya da ücretsiz fark etmez, hazır platformlarda siteniz o şirketin kurallarına bağlıdır. Fiyat artarsa ya da özellik kaldırılırsa taşınmak zordur. Profesyonel sitede de bu riski tamamen sıfırlamak için birkaç şeye dikkat edin:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Alan adı sizin adınıza kayıtlı olsun, ajansın değil.",
+            "Kaynak kod ve yönetim paneli erişimi size teslim edilsin; bunu sözleşmeye yazdırın.",
+            "Site açık bir altyapıda kurulsun (WordPress, Next.js, Laravel gibi), böylece başka bir geliştirici de devam edebilir."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Orta yol: WordPress.org"
+        },
+        {
+          "type": "p",
+          "text": "WordPress.com hazır bir platformdur. WordPress.org ise kendi sunucunuza kurduğunuz açık kaynak yazılımdır. İkincisi platform ücretinden kurtarır ve esneklik verir, ama güncelleme, yedekleme ve güvenlik sizin sorumluluğunuzdadır. Bunu kendiniz yapmayacaksanız bir bakım anlaşması gerekir."
+        },
+        {
+          "type": "h2",
+          "text": "Karar vermeden önce kendinize sorun"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Siteyi kaç yıl kullanacaksınız? İki yıl ve üzeri için profesyonel site toplamda genellikle daha az tutar.",
+            "Müşteri verisi toplayacak mısınız?",
+            "Rakiplerinizin siteleri nasıl? Sektör standardının altında kalmak güven kaybettirir.",
+            "Önümüzdeki bir yılda yeni hizmet, ödeme ya da dil ekleyecek misiniz?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Teklif alırken sormanız gerekenler için [bu rehbere](/blog/web-tasarimi-hizmetleri) bakabilirsiniz."
+        },
+        {
+          "type": "h2",
+          "text": "Geçiş yapmanız gerekirse"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Alan adınızı koruyun; adres değişirse Google'daki yeriniz sıfırlanabilir.",
+            "Eski sayfaları yeni adreslere 301 yönlendirmesiyle bağlayın, yoksa linkler kırılır.",
+            "Başlık, açıklama ve yapısal veriyi yeni sitede yeniden kurun.",
+            "E-postalarınız eski platformdaysa onları da taşıyın."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Sık sorulan sorular"
+        },
+        {
+          "type": "p",
+          "text": "Wix ya da WordPress.com'un ücretli planı profesyonel site sayılır mı?"
+        },
+        {
+          "type": "p",
+          "text": "Kısmen. Ücretli plan reklamları kaldırır ve kendi alan adınızı verir, ama kod, sunucu ve platform kuralları yine şirketin elindedir."
+        },
+        {
+          "type": "p",
+          "text": "Ücretsiz platformdan profesyonel siteye geçiş ne kadar sürer?"
+        },
+        {
+          "type": "p",
+          "text": "İçerik miktarına göre genellikle 2–6 hafta. En çok zaman yönlendirmeler ve SEO'yu korumak için harcanır."
+        },
+        {
+          "type": "p",
+          "text": "Profesyonel site yaptırırsam içeriği kendim güncelleyebilir miyim?"
+        },
+        {
+          "type": "p",
+          "text": "Evet. Profesyonel siteler genelde bir yönetim paneliyle teslim edilir; metin ve görselleri kendiniz değiştirebilirsiniz."
+        },
+        {
+          "type": "p",
+          "text": "Mevcut sitenizin Google ve yapay zekâ asistanları tarafından nasıl okunduğunu [ücretsiz site analizimizle](/site-analizi) görebilirsiniz."
+        }
+      ],
+      "en": [
+        {
+          "type": "p",
+          "text": "This article is available in Turkish only."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "trendyol-saticisi-kendi-e-ticaret-sitesi",
+    "relatedService": "web",
+    "locales": [
+      "tr"
+    ],
+    "date": "2026-11-08",
+    "readMin": 7,
+    "category": {
+      "tr": "E-ticaret",
+      "en": "E-commerce"
+    },
+    "title": {
+      "tr": "Trendyol Satıcısı Kendi E-Ticaret Sitesini Açmalı mı? Hesapla Karar Rehberi",
+      "en": "Should a Trendyol Seller Open Their Own Online Store?"
+    },
+    "excerpt": {
+      "tr": "Komisyon mu, reklam maliyeti mi? Kendi e-ticaret sitenizin ne zaman kendini ödediğini basit bir hesapla görün; ETBİS, ödeme ve kargo gibi atlanan adımlar da içinde.",
+      "en": "When does your own online store pay for itself compared with marketplace commission?"
+    },
+    "answer": {
+      "tr": "Trendyol'u kapatmadan yanına kendi sitenizi açmak çoğu satıcı için en güvenli yol. Kendi site; tekrar alınan ürünlerde, yüksek sepet tutarında ve adıyla aranan markalarda kendini öder. Belirleyici olan komisyon değil, reklamla gelen sipariş başına maliyettir: kendi sitedeki sipariş başı kazanç farkı reklam maliyetinden büyükse geçiş kârlıdır. Kendi sitede satışa başlamadan önce ETBİS kaydı gerekir.",
+      "en": "Most sellers should keep their marketplace store and add their own site; it pays off when ad cost per order is lower than the commission saved."
+    },
+    "body": {
+      "tr": [
+        {
+          "type": "p",
+          "text": "Trendyol'da düzenli satış yapıyorsanız iki şey bir noktada canınızı sıkar: her siparişten kesilen komisyon ve bir kez alışveriş yapan müşteriye bir daha ulaşamamak. Kendi e-ticaret sitesi ikisini de çözer ama yeni bir sorun getirir: trafiği artık siz getirirsiniz."
+        },
+        {
+          "type": "p",
+          "text": "Bu yazıda kararı duyguyla değil hesapla vermeniz için basit bir yöntem, hangi işlerin kendi sitede daha iyi çalıştığını ve geçerken atlanan yasal ve teknik adımları anlatıyoruz."
+        },
+        {
+          "type": "h2",
+          "text": "Kısa cevap"
+        },
+        {
+          "type": "p",
+          "text": "Trendyol'u kapatmayın, yanına kendi sitenizi açın. Kendi site şu üç durumda kendini öder: müşterileriniz aynı ürünü tekrar tekrar alıyorsa, sepet tutarınız yüksekse ya da markanız kendi başına aranıyorsa. Henüz ürün test ediyorsanız, reklam bütçeniz yoksa ya da müşteri sadece fiyata bakıyorsa pazaryerinde kalmak daha mantıklıdır."
+        },
+        {
+          "type": "h2",
+          "text": "Pazaryeri ne veriyor, karşılığında ne alıyor?"
+        },
+        {
+          "type": "p",
+          "text": "Trendyol size hazır trafik, müşterinin platforma duyduğu güven, ödeme altyapısı ve kargo anlaşması verir. Satış olmazsa ödeme de olmaz. Karşılığında:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Komisyon: kategoriye göre yaklaşık %5 ile %27 arasında değişiyor, komisyon faturasına ayrıca KDV ekleniyor. Mağazanıza özel oran Satıcı Paneli'ndeki anlaşma bilgilerinde yazar.",
+            "Müşteri verisi: alıcının e-postasına ve telefonuna pazarlama için sahip olmazsınız. Tekrar satış için yine platformda görünmeniz gerekir.",
+            "Fiyat baskısı: aynı ürün sayfasında rakiple yan yana durursunuz, kampanya dönemlerinde indirim beklentisi yüksektir.",
+            "Marka: sayfa düzeni, ton ve sunum platformun kalıbı içinde kalır."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kendi sitenizde bu dördü size geçer. Bedeli de iki iştir: trafiği getirmek ve güven kazanmak."
+        },
+        {
+          "type": "h2",
+          "text": "Karar hesabı: kendi siteniz ne zaman kendini öder?"
+        },
+        {
+          "type": "p",
+          "text": "Basit bir karşılaştırma yapın. Aşağıdaki rakamlar örnektir, kendi rakamlarınızla değiştirin:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ortalama sipariş tutarı: 600 TL, Trendyol komisyonu %20 → sipariş başına 120 TL.",
+            "Kendi sitede ödeme kuruluşu kesintisi örneğin %3 → sipariş başına 18 TL. Fark: sipariş başına yaklaşık 100 TL.",
+            "Ayda 100 sipariş kendi siteden gelirse fark 10.000 TL eder.",
+            "Sitenin aylık sabit gideri (platform veya hosting, bakım, eklentiler) örneğin 3.000 TL ise geriye 7.000 TL kalır."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kalan 7.000 TL, reklama harcayabileceğiniz üst sınırdır. Yani reklamla gelen her siparişin size maliyeti 70 TL'nin altındaysa kendi site kârlıdır, üstündeyse zarar ettirir. Asıl belirleyici komisyon değil, sipariş başına reklam maliyetidir. Bu yüzden tekrar alışveriş yapan müşteri çok değerlidir: ikinci siparişi getirmek için reklam ödemezsiniz, bir e-posta yeter."
+        },
+        {
+          "type": "p",
+          "text": "Kargo bedelini ve iade oranını da hesaba katın. Pazaryerinin kargo anlaşması kendi sitenizde alacağınız fiyattan genellikle daha ucuzdur."
+        },
+        {
+          "type": "h2",
+          "text": "Kendi site hangi işlerde daha iyi çalışır?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Tekrar alınan ürünler: kahve, bakım ürünleri, mama, sarf malzemesi. Hatırlatma e-postası ve abonelik kurabilirsiniz.",
+            "Niş ve sadık kitle: el yapımı ürünler, özel tasarım, butik marka. Müşteri sizi adınızla arıyorsa pazaryerinin trafiğine daha az ihtiyacınız vardır.",
+            "Yüksek sepet tutarı: mobilya, aydınlatma, ekipman. Komisyonun tutarı büyüdükçe doğrudan satışın kazancı artar.",
+            "Toptan ve bayi satışı: teklif formu, toplu fiyat, bayi girişi gibi ihtiyaçlar pazaryerinin standart mağaza yapısına sığmaz.",
+            "Markası güçlü işler: fotoğraf, ambalaj ve hikâye sizi ayırıyorsa kendi siteniz bunu tam gösterir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Şu durumlarda ise pazaryerinde kalın:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ürünü henüz test ediyorsunuz, düzenli satış akışı yok.",
+            "Ürün herkeste var ve müşteri sadece fiyata bakıyor.",
+            "Reklam bütçeniz ya da reklamı yönetecek zamanınız yok."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "İkisini birlikte yürütmek"
+        },
+        {
+          "type": "p",
+          "text": "Çoğu satıcı için en sağlam yol iki kanalı birlikte işletmektir: yeni müşteri pazaryerinde gelir, sadık müşteri kendi sitede alışveriş yapar."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ürün ayrımı: bazı ürünleri ya da setleri yalnızca kendi sitenizde satın, böylece fiyat karşılaştırması yapılmaz.",
+            "Kendi kitleniz: Instagram takipçilerinizi ve mevcut müşterilerinizi kendi siteye yönlendirin, e-posta listesi toplayın.",
+            "Stok senkronu: iki kanalın stoğu aynı sistemden yönetilmeli. Elle güncellerseniz biten ürüne iki kanaldan sipariş gelir."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Paket içine kendi sitenizin adresini ya da indirim kartı koymayı düşünüyorsanız önce satıcı sözleşmenizi okuyun. Pazaryerleri müşteriyi platform dışına yönlendirmeyi genellikle kısıtlar, kural ihlali mağaza puanınıza mal olabilir."
+        },
+        {
+          "type": "h2",
+          "text": "Kurmadan önce: yasal adımlar"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "ETBİS kaydı: kendi e-ticaret sitenizde satış yapacaksanız Elektronik Ticaret Bilgi Sistemi'ne faaliyete başlamadan önce kayıt olmanız gerekir.",
+            "Sözleşme metinleri: mesafeli satış sözleşmesi, ön bilgilendirme formu, cayma hakkı ve iade koşulları sipariş sırasında açıkça gösterilmeli.",
+            "KVKK: aydınlatma metni ve çerez bildirimi; pazarlama e-postası için ayrıca açık onay alın.",
+            "Fatura: e-arşiv fatura altyapınızın kendi sitedeki siparişlere de bağlanması gerekir. Detaylar için mali müşavirinize danışın."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Kurmadan önce: teknik kararlar"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Altyapı: ilk site için Shopify, ikas, Ticimax veya WooCommerce gibi hazır platformlar hızlı başlatır. Abonelik, bayi fiyatı ya da özel iş akışı gerekiyorsa özel yazılım uzun vadede daha esnektir ama başlangıç maliyeti yüksektir.",
+            "Ödeme: iyzico, PayTR, Param gibi bir ödeme kuruluşuyla anlaşırsınız. Kesinti oranı kart tipine ve taksite göre değişir. Ödeme kuruluşunun kendi ödeme sayfasını kullanırsanız kart bilgisi sizin sunucunuza hiç gelmez, güvenlik yükünün büyük kısmı onlarda kalır.",
+            "Kargo: anlaştığınız kargo firmasının entegrasyonu, siparişin elle etiket basmadan kargoya düşmesini sağlar.",
+            "Hız ve mobil: alışverişin büyük kısmı telefondan yapılıyor. Ürün sayfası telefonda yavaş açılıyorsa reklam bütçeniz boşa gider.",
+            "Arama ve yapay zekâ: ürün sayfalarında Product yapısal verisi (fiyat, stok, değerlendirme) olsun. Google ve ChatGPT gibi asistanlar ürününüzü bu bilgilerle okur."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Trafik nereden gelecek?"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Google Alışveriş reklamları: satın almaya hazır kişiye ulaşır, ürün feed'i ile çalışır.",
+            "Instagram reklamları ve içerik: görsel ürünlerde güçlüdür, mevcut takipçi kitlenizle başlayın.",
+            "SEO ve rehber içerikler: \"X nasıl seçilir\" gibi yazılar yavaş ama ücretsiz trafik getirir.",
+            "E-posta: ilk siparişten sonra en ucuz satış kanalınızdır."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "İlk aylarda küçük bütçelerle deneyin ve her kanalın sipariş başına maliyetini yukarıdaki hesapla karşılaştırın."
+        },
+        {
+          "type": "h2",
+          "text": "Sık sorulan sorular"
+        },
+        {
+          "type": "p",
+          "text": "Kendi sitemi açarsam Trendyol mağazamı kapatmam gerekir mi?"
+        },
+        {
+          "type": "p",
+          "text": "Hayır. İki kanalı birlikte yürütmek yasak değil ve çoğu satıcı için en güvenli yol."
+        },
+        {
+          "type": "p",
+          "text": "İlk aylarda ne kadar satış beklemeliyim?"
+        },
+        {
+          "type": "p",
+          "text": "Trafik sıfırdan başlar. Ne kadar hızlı büyüyeceği reklam bütçenize, mevcut takipçi kitlenize ve ürününüzün aranma durumuna bağlıdır. İlk üç ayı deneme dönemi olarak planlayın."
+        },
+        {
+          "type": "p",
+          "text": "Hangi altyapı en ucuz?"
+        },
+        {
+          "type": "p",
+          "text": "WooCommerce'in yazılımı ücretsizdir ama hosting, güvenlik ve bakım sizdedir. Shopify, ikas ve Ticimax gibi platformlar aylık ücret alır ama altyapıyı onlar yönetir. Toplam maliyeti bir yıl üzerinden karşılaştırın."
+        },
+        {
+          "type": "p",
+          "text": "Mobil uygulama gerekir mi?"
+        },
+        {
+          "type": "p",
+          "text": "Başlangıçta hayır. Telefonda hızlı açılan bir site yeterlidir. Tekrar alışveriş oranınız ve müşteri sayınız yükseldiğinde uygulama düşünülebilir."
+        },
+        {
+          "type": "p",
+          "text": "Sitenizi kurduktan sonra Google'ın ve yapay zekâ asistanlarının onu doğru okuyup okumadığını [ücretsiz site taramamızla](/site-analizi) görebilirsiniz. Kaynaklar: [Paraşüt, Trendyol komisyon oranları](https://www.parasut.com/blog/trendyol-magaza-komisyon-oranlari), [Paraşüt, ETBİS kayıt zorunluluğu](https://www.parasut.com/blog/elektronik-ticaret-sitelerinin-etbise-kayit-zorunlulugu)."
+        }
+      ],
+      "en": [
+        {
+          "type": "p",
+          "text": "This article is available in Turkish only."
+        }
+      ]
+    }
+  },
+  {
     "slug": "ai-search-readiness-checklist-2026",
     "relatedService": "seo",
     "locales": [
@@ -217,7 +673,7 @@
       "en"
     ],
     "date": "2026-11-01",
-    "readMin": 5,
+    "readMin": 6,
     "category": {
       "tr": "GEO",
       "en": "GEO"
@@ -231,8 +687,8 @@
       "en": "Four major AI companies will support opting out of AI training with a single robots.txt rule. How to write it, who applies it when, and why it doesn't affect your visibility in AI search."
     },
     "answer": {
-      "tr": "30 Ekim 2026'da OpenAI, Google, Microsoft ve Anthropic, yapay zekâ eğitimi için veri toplamayı tek bir robots.txt kuralıyla kapatmayı destekleyeceklerini açıkladı. Kural \"User-agent: __usage_ai-training\" ve \"Disallow: /\" satırlarından oluşuyor. Yalnızca eğitimi kapatıyor; ChatGPT, Claude ve Perplexity'nin arama botlarını etkilemiyor, yani siteniz yapay zekâ cevaplarında kaynak olarak çıkmaya devam edebilir. Anthropic kuralı şimdiden uyguluyor; Microsoft'un 1 Şubat 2027'de, Google'ın 2027 başında başlayacağı bildiriliyor, OpenAI ise \"önümüzdeki aylarda\" diyor.",
-      "en": "On 30 October 2026, OpenAI, Google, Microsoft and Anthropic said they will support opting out of AI-training data collection with a single robots.txt rule: \"User-agent: __usage_ai-training\" followed by \"Disallow: /\". It only covers training; it does not affect the search bots of ChatGPT, Claude or Perplexity, so your site can still be cited in AI answers. Anthropic already honours it; Microsoft is reported to start on 1 February 2027 and Google in early 2027, while OpenAI says \"in the coming months\"."
+      "tr": "30 Ekim 2026'da OpenAI, Google, Microsoft ve Anthropic, yapay zekâ eğitimi için veri toplamayı tek bir robots.txt kuralıyla kapatmayı destekleyeceklerini açıkladı. Kural \"User-agent: __usage_ai-training\" ve \"Disallow: /\" satırlarından oluşuyor. Yalnızca eğitimi kapatıyor; ChatGPT, Claude ve Perplexity'nin arama botlarını etkilemiyor, yani siteniz yapay zekâ cevaplarında kaynak olarak çıkmaya devam edebilir. Anthropic kuralı 30 Ekim'den itibaren kademeli olarak uyguluyor. Microsoft 1 Şubat 2027'de, Google 2027 başında başlayacağını resmi olarak duyurdu. OpenAI ise henüz tarih vermedi. Dikkat: robots.txt'de bir şirketin botuna ayrıca izin verdiyseniz (örneğin ClaudeBot için Allow), o şirket için bu bota özel kural geçerli olur.",
+      "en": "On 30 October 2026, OpenAI, Google, Microsoft and Anthropic said they will support opting out of AI-training data collection with a single robots.txt rule: \"User-agent: __usage_ai-training\" followed by \"Disallow: /\". It only covers training; it does not affect the search bots of ChatGPT, Claude or Perplexity, so your site can still be cited in AI answers. Anthropic has been rolling it out gradually since 30 October. Microsoft has officially said it will start on 1 February 2027 and Google in early 2027. OpenAI has not given a date yet. Note: if your robots.txt separately allows a company's bot (an Allow for ClaudeBot, say), that bot-specific rule wins for that company."
     },
     "body": {
       "tr": [
@@ -278,16 +734,48 @@
         {
           "type": "ul",
           "items": [
-            "Anthropic (Claude): kuralı şimdiden uyguluyor.",
-            "Microsoft: 1 Şubat 2027'de başlayacağı bildiriliyor.",
-            "Google: 2027 başında başlayacağı bildiriliyor.",
-            "OpenAI (ChatGPT): \"önümüzdeki aylarda\" diyor, kesin tarih vermedi.",
+            "Anthropic (Claude): 30 Ekim'den itibaren kademeli olarak uyguluyor (Anthropic yardım sayfası).",
+            "Microsoft (Bing, Copilot): 1 Şubat 2027'de başlıyor (Bing resmi blogu).",
+            "Google: 2027 başında başlıyor (Google Search Central blogu ve tarayıcı dokümanı).",
+            "OpenAI (ChatGPT): desteklediğini açıkladı ama kesin tarih vermedi.",
             "Meta: fikri desteklediğini söylüyor ama uygulama sözü vermedi."
           ]
         },
         {
           "type": "p",
           "text": "Bu tarihler gelene kadar eski yöntemi bırakmayın: GPTBot, ClaudeBot ve Google-Extended engelleriniz varsa yerinde kalsın. OpenAI de yeni kuralın mevcut ayarların yerini almayacağını söylüyor."
+        },
+        {
+          "type": "h2",
+          "text": "Dikkat: bota özel kural genel kuralı geçer"
+        },
+        {
+          "type": "p",
+          "text": "Robots.txt dosyanızda bir şirketin eğitim botu için ayrı bir bölüm varsa, o şirket genel kurala değil o bölüme bakar. Örneğin ClaudeBot için \"Allow: /\" yazdıysanız, genel \"eğitim yok\" kuralı Claude için geçersiz kalır. Google için de aynısı geçerli: Google-Extended için açık bir kuralınız varsa Google onu uygular; yoksa yeni kuralı Google-Extended engellenmiş gibi yorumlar."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Eğitimi kapatmak istiyorsanız GPTBot, ClaudeBot ve Google-Extended için eski \"Allow\" satırlarınızı kaldırın ya da \"Disallow\" yapın.",
+            "Yeni kuralı kendi bölümü olarak yazın. \"User-agent: *\" altındaki satırlar bu kurala sayılmaz."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Microsoft: eğitim ve yapay zekâ cevapları için ayrı tercih"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft eğitimi ve yapay zekâ cevaplarında kullanılmayı (grounding) ayrı ayarlatıyor. Eğitimi kapatıp Copilot ve Bing cevaplarında görünmeye devam edebilirsiniz. İkisi de varsayılan olarak açık ve klasik Bing sıralamanızı etkilemiyor."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "15 Aralık 2026: NoArchive veya NoCache etiketi kullanan siteler için Bing Webmaster Tools'ta geçici bir ayar açılıyor.",
+            "1 Şubat 2027: Microsoft yeni tercihleri taramada uygulamaya başlıyor.",
+            "1 Mart 2027: Yapay zekâ cevaplarından çıkmak için NoArchive/NoCache'e güvenen sitelerin yeni tercihi bu tarihe kadar ayarlaması gerekiyor.",
+            "Grounding'i kapatmak sitenizin yapay zekâ cevaplarında görünmesini belirgin şekilde azaltır. Yerel işletmeler için önermiyoruz."
+          ]
         },
         {
           "type": "h2",
@@ -328,7 +816,7 @@
         },
         {
           "type": "p",
-          "text": "Sitenizin robots.txt dosyasının hangi botlara ne izin verdiğini ve yeni ortak kuralı kullanıp kullanmadığını [ücretsiz site taramamızla](/site-analizi) görebilirsiniz. Kaynaklar: [SiliconANGLE](https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard/), [Engadget](https://www.engadget.com/2303225/google-openai-anthropic-ai-crawling-controls/)."
+          "text": "Sitenizin robots.txt dosyasının hangi botlara ne izin verdiğini ve yeni ortak kuralı kullanıp kullanmadığını [ücretsiz site taramamızla](/site-analizi) görebilirsiniz. Kaynaklar: [SiliconANGLE](https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard/), [Engadget](https://www.engadget.com/2303225/google-openai-anthropic-ai-crawling-controls/). Güncelleme kaynakları: [PPC Land](https://ppc.land/google-and-bing-back-one-robots-txt-rule-to-opt-out-of-ai-training/), [Search Engine Roundtable](https://seroundtable.com/microsoft-bing-ai-controls-42429.html)."
         }
       ],
       "en": [
@@ -374,16 +862,48 @@
         {
           "type": "ul",
           "items": [
-            "Anthropic (Claude): already honours it.",
-            "Microsoft: reported to start on 1 February 2027.",
-            "Google: reported to start in early 2027.",
-            "OpenAI (ChatGPT): \"in the coming months\", no firm date.",
-            "Meta: supports the idea but hasn't committed to implementing it."
+            "Anthropic (Claude): rolling it out gradually since 30 October (Anthropic help page).",
+            "Microsoft (Bing, Copilot): starts on 1 February 2027 (official Bing blog).",
+            "Google: starts in early 2027 (Google Search Central blog and crawler docs).",
+            "OpenAI (ChatGPT): has committed to it but given no date.",
+            "Meta: says it supports the idea but has not committed to applying it."
           ]
         },
         {
           "type": "p",
           "text": "Until those dates arrive, keep your existing rules: if you block GPTBot, ClaudeBot or Google-Extended, leave those lines in place. OpenAI also says the new signal won't replace its current controls."
+        },
+        {
+          "type": "h2",
+          "text": "Watch out: a bot-specific rule beats the shared one"
+        },
+        {
+          "type": "p",
+          "text": "If your robots.txt has a separate section for a company's training bot, that company follows that section, not the shared rule. If you wrote \"Allow: /\" for ClaudeBot, for example, the shared \"no training\" rule does not apply to Claude. Google works the same way: an explicit Google-Extended rule wins; without one, Google reads the shared rule as if Google-Extended were disallowed."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "If you want training off, remove old \"Allow\" lines for GPTBot, ClaudeBot and Google-Extended, or change them to \"Disallow\".",
+            "Write the new rule as its own section. Lines under \"User-agent: *\" do not count for it."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Microsoft: separate choices for training and AI answers"
+        },
+        {
+          "type": "p",
+          "text": "Microsoft lets you set training and use in AI answers (grounding) separately. You can turn training off and still appear in Copilot and Bing answers. Both are on by default, and neither affects your classic Bing ranking."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "15 December 2026: a temporary setting appears in Bing Webmaster Tools for sites using NoArchive or NoCache.",
+            "1 February 2027: Microsoft starts applying the new preferences when it crawls.",
+            "1 March 2027: sites relying on NoArchive/NoCache to stay out of AI answers need to set the new preference by this date.",
+            "Turning grounding off clearly reduces how often your site appears in AI answers. We don't recommend it for local businesses."
+          ]
         },
         {
           "type": "h2",
@@ -424,10 +944,11 @@
         },
         {
           "type": "p",
-          "text": "See which bots your robots.txt allows, and whether it uses the new shared rule, with our [free site scan](/en/site-audit). Sources: [SiliconANGLE](https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard/), [Engadget](https://www.engadget.com/2303225/google-openai-anthropic-ai-crawling-controls/)."
+          "text": "See which bots your robots.txt allows, and whether it uses the new shared rule, with our [free site scan](/en/site-audit). Sources: [SiliconANGLE](https://siliconangle.com/2026/10/30/google-anthropic-and-others-to-support-new-ai-crawling-opt-out-standard/), [Engadget](https://www.engadget.com/2303225/google-openai-anthropic-ai-crawling-controls/). Update sources: [PPC Land](https://ppc.land/google-and-bing-back-one-robots-txt-rule-to-opt-out-of-ai-training/), [Search Engine Roundtable](https://seroundtable.com/microsoft-bing-ai-controls-42429.html)."
         }
       ]
-    }
+    },
+    "updated": "2026-11-05"
   },
   {
     "slug": "izmir-dis-klinigi-siteleri-yapay-zeka-taramasi-2026",
