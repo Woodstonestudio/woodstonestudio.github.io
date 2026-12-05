@@ -135,6 +135,7 @@ export const workPage: Record<Locale, WorkPageDict> = {
         tags: ["Mobil oyun", "Retro piksel"],
         url: "https://apps.apple.com/app/pixel-fox-star-dash/id6838053992",
         cta: "App Store'da Gör",
+        img: "/work/pixelfox-game.webp",
         links: [
           { label: "App Store", url: "https://apps.apple.com/app/pixel-fox-star-dash/id6838053992" },
         ],
@@ -254,6 +255,7 @@ export const workPage: Record<Locale, WorkPageDict> = {
         tags: ["Mobile game", "Retro pixel"],
         url: "https://apps.apple.com/app/pixel-fox-star-dash/id6838053992",
         cta: "View on the App Store",
+        img: "/work/pixelfox-game.webp",
         links: [
           { label: "App Store", url: "https://apps.apple.com/app/pixel-fox-star-dash/id6838053992" },
         ],
