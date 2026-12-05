@@ -37,7 +37,7 @@
 <h2>Özellikleri sunmak için işlenen, saklamadığımız veriler</h2>
 <ul>
   <li><strong>Konum:</strong> Namaz vakitlerini, kıble yönünü ve yakındaki camileri gösterebilmek için cihazınızın konumu kullanılır. Konumunuz bizim sunucularımızda saklanmaz ve hesabınızla ilişkilendirilmez. Namaz vakitleri için koordinatlarınız Aladhan (api.aladhan.com), yakındaki camiler için OpenStreetMap Overpass (overpass-api.de) hizmetine gönderilir. Kıble yönü tamamen cihazınızda hesaplanır.</li>
-  <li><strong>Yapay zekâ sohbeti:</strong> Sohbet bölümünde sorduğunuz sorular, yanıt üretilebilmesi için sunucumuz (Google Cloud / Firebase) üzerinden yapay zekâ hizmet sağlayıcımız OpenAI'ye iletilir. Sorularınız sunucumuzda saklanmaz; sohbet geçmişiniz yalnızca cihazınızda tutulur. Sorularınıza kişisel bilgi yazmamanızı öneririz.</li>
+  <li><strong>Yapay zekâ sohbeti:</strong> Sohbet bölümünde sorduğunuz sorular, yanıt üretilebilmesi için sunucumuz (Vercel) üzerinden yapay zekâ hizmet sağlayıcımız OpenAI'ye iletilir. Sorularınız sunucumuzda saklanmaz; sohbet geçmişiniz yalnızca cihazınızda tutulur. Sorularınıza kişisel bilgi yazmamanızı öneririz.</li>
   <li><strong>Kur'an metni ve tilavet sesleri:</strong> Sure metinleri alquran.cloud, tilavet ses dosyaları everyayah.com üzerinden indirilir. Bu hizmetlere hesap bilginiz gönderilmez.</li>
 </ul>
 
@@ -52,7 +52,7 @@
 </ul>
 
 <h2>Verilerin paylaşıldığı hizmet sağlayıcılar</h2>
-<p>Verileriniz yalnızca Uygulamanın özelliklerini sunmak için şu hizmet sağlayıcılarla işlenir: Google Firebase (kimlik doğrulama, veritabanı, sunucu fonksiyonları), OpenAI (yapay zekâ yanıtları), Expo, Apple ve Google (bildirimler, uygulama dağıtımı), Aladhan (namaz vakitleri), OpenStreetMap Overpass (cami arama), alquran.cloud ve everyayah.com (Kur'an metni ve sesleri).</p>
+<p>Verileriniz yalnızca Uygulamanın özelliklerini sunmak için şu hizmet sağlayıcılarla işlenir: Google Firebase (kimlik doğrulama, veritabanı), Vercel (yapay zekâ isteklerini ileten sunucu), OpenAI (yapay zekâ yanıtları), Expo, Apple ve Google (bildirimler, uygulama dağıtımı), Aladhan (namaz vakitleri), OpenStreetMap Overpass (cami arama), alquran.cloud ve everyayah.com (Kur'an metni ve sesleri).</p>
 
 <h2>Saklama ve silme</h2>
 <ul>
@@ -92,7 +92,7 @@
 <h2>Data processed to provide features, not stored by us</h2>
 <ul>
   <li><strong>Location:</strong> Used to show prayer times, the qibla direction and nearby mosques. It is not stored on our servers and not linked to your account. Coordinates are sent to Aladhan (api.aladhan.com) for prayer times and to OpenStreetMap Overpass (overpass-api.de) for nearby mosques. The qibla direction is computed on your device.</li>
-  <li><strong>AI chat:</strong> Questions you ask in Chat are forwarded through our server (Google Cloud / Firebase) to our AI provider OpenAI to generate an answer. They are not stored on our server; your chat history is kept only on your device. Please do not include personal information in your questions.</li>
+  <li><strong>AI chat:</strong> Questions you ask in Chat are forwarded through our server (Vercel) to our AI provider OpenAI to generate an answer. They are not stored on our server; your chat history is kept only on your device. Please do not include personal information in your questions.</li>
   <li><strong>Quran text and recitations:</strong> Surah texts are loaded from alquran.cloud and recitation audio from everyayah.com. No account information is sent to these services.</li>
 </ul>
 
@@ -107,7 +107,7 @@
 </ul>
 
 <h2>Service providers</h2>
-<p>Your data is processed only to provide the App's features, by: Google Firebase (authentication, database, server functions), OpenAI (AI answers), Expo, Apple and Google (notifications, app distribution), Aladhan (prayer times), OpenStreetMap Overpass (mosque search), alquran.cloud and everyayah.com (Quran text and audio).</p>
+<p>Your data is processed only to provide the App's features, by: Google Firebase (authentication, database), Vercel (server relaying AI requests), OpenAI (AI answers), Expo, Apple and Google (notifications, app distribution), Aladhan (prayer times), OpenStreetMap Overpass (mosque search), alquran.cloud and everyayah.com (Quran text and audio).</p>
 
 <h2>Retention and deletion</h2>
 <ul>
