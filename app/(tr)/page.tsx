@@ -2,7 +2,6 @@ import { SalonBand } from "@/components/salon-band";
 import { LatestPosts } from "@/components/latest-posts";
 import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
-import { JoVVo } from "@/components/jovvo-section";
 import { ShqipTR } from "@/components/shqiptr-section";
 import { BalkanTR } from "@/components/balkantr-section";
 import { Services } from "@/components/services";
@@ -34,7 +33,6 @@ export default function Home() {
         <Hero />
         <BalkanTR />
         <ShqipTR />
-        <JoVVo />
         <QuickAnswers locale="tr" />
         <Services />
         <SalonBand locale="tr" />

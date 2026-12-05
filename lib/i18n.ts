@@ -26,7 +26,7 @@ export const trNav = {
   locale: "tr",
   ariaLabel: "Ana menü",
   links: [
-    { href: "/#jovvo", label: "Uygulamalar" },
+    { href: "/#balkantr", label: "Uygulamalar" },
     { href: "/#services", label: "Hizmetler" },
     { href: "/calismalar", label: "Çalışmalar" },
     { href: "/hakkimizda", label: "Hakkımızda" },
@@ -49,7 +49,7 @@ export const enNav = {
   locale: "en",
   ariaLabel: "Main menu",
   links: [
-    { href: "/en#jovvo", label: "Apps" },
+    { href: "/en#balkantr", label: "Apps" },
     { href: "/en#services", label: "Services" },
     { href: "/en/work", label: "Work" },
     { href: "/en/about", label: "About" },
