@@ -4,6 +4,7 @@ import { Nav } from "@/components/nav";
 import { Hero } from "@/components/hero";
 import { JoVVo } from "@/components/jovvo-section";
 import { ShqipTR } from "@/components/shqiptr-section";
+import { BalkanTR } from "@/components/balkantr-section";
 import { Services } from "@/components/services";
 import { WorkShowcase } from "@/components/work-showcase";
 import { Testimonials } from "@/components/testimonials";
@@ -32,8 +33,9 @@ export default function HomeEN() {
       <Nav t={enNav} />
       <main>
         <Hero t={enHero} />
-        <JoVVo t={enSections.jovvo} />
+        <BalkanTR t={enSections.balkantr} />
         <ShqipTR t={enSections.shqiptr} />
+        <JoVVo t={enSections.jovvo} />
         <QuickAnswers locale="en" />
         <Services t={enSections.services} />
         <SalonBand locale="en" />
