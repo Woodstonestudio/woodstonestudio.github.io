@@ -74,7 +74,7 @@ export const trHero = {
   titleLine2: "işinizi dijitale taşıyoruz",
   strip1: "Tasarım · Yazılım",
   strip2: "Otomasyon",
-  lead: "WoodstoneStudio; web siteleri, web ve mobil uygulamalar, yapay zekâ çözümleri, iş süreçleri otomasyonu ve özel yazılım geliştiren bağımsız bir dijital teknoloji stüdyosudur. Hepsini bir ürün ekibinin titizliğiyle tasarlıyor ve geliştiriyoruz.",
+  lead: "WoodstoneStudio; mobil uygulamalar, yapay zekâ destekli ürünler, web uygulamaları, web siteleri ve özel yazılım geliştiren bağımsız bir dijital teknoloji stüdyosudur. App Store ve Google Play'de yayında olan kendi uygulamalarımız da var. Hepsini bir ürün ekibinin titizliğiyle tasarlıyor ve geliştiriyoruz.",
   ctaPrimary: "Çalışmalarımızı Görün",
   ctaSecondary: "Bize Ulaşın",
 };
@@ -85,7 +85,7 @@ export const enHero = {
   titleLine2: "your business into digital",
   strip1: "Design · Software",
   strip2: "Automation",
-  lead: "WoodstoneStudio is an independent digital technology studio that builds websites, web and mobile applications, AI solutions, business process automation and custom software — all designed and built with the discipline of a product team.",
+  lead: "WoodstoneStudio is an independent digital technology studio that builds mobile apps, AI-powered products, web applications, websites and custom software, with its own apps live on the App Store and Google Play — all designed and built with the discipline of a product team.",
   ctaPrimary: "See Our Work",
   ctaSecondary: "Get in Touch",
 };
@@ -135,10 +135,10 @@ export const trSections = {
     pricing: {
       title: "Başlangıç fiyatları",
       items: [
-        { name: "Web sitesi", desc: "İşinize göre kurgulanmış, amaca özel siteler", from: "15.000 ₺'den başlar", href: "/web-tasarim" },
-        { name: "E-ticaret", desc: "Büyümeye hazır, ölçeklenebilir online mağazalar", from: "50.000 ₺'den başlar", href: "/e-ticaret" },
         { name: "Mobil uygulama", desc: "Fikirden mağazaya, yayına hazır mobil ürünler", from: "150.000 ₺'den başlar", href: "/mobil-uygulama" },
         { name: "SaaS & MVP", desc: "Konseptten MVP'ye ürün tasarımı ve geliştirme", from: "200.000 ₺'den başlar", href: "/saas-gelistirme" },
+        { name: "Web sitesi", desc: "İşinize göre kurgulanmış, amaca özel siteler", from: "15.000 ₺'den başlar", href: "/web-tasarim" },
+        { name: "E-ticaret", desc: "Büyümeye hazır, ölçeklenebilir online mağazalar", from: "50.000 ₺'den başlar", href: "/e-ticaret" },
       ],
       note: "Her proje hedeflerinize, özelliklerine ve gereksinimlerinize göre ayrı kapsamlanır.",
       calcLabel: "Tahmini fiyat hesaplayın →",
@@ -148,8 +148,8 @@ export const trSections = {
     t2: "tek stüdyo",
     lead: "Dijital ürünleri fikirden yayına kadar tasarlıyor, geliştiriyor ve otomatikleştiriyoruz. Çoğu iş bu disiplinlerin birkaçına aynı anda dokunur; hepsini tek çatı altında tutmamızın sebebi de bu.",
     groups: [
+      { title: "Geliştirme", href: "/mobil-uygulama", href2: "/saas-gelistirme", href2Label: "SaaS & MVP →", line: "Mobil uygulama, web uygulaması ve özel yazılımı fikirden mağazaya kadar geliştiriyoruz.", items: ["Mobil uygulamalar (iOS, Android)", "Yapay zekâ destekli uygulamalar", "SaaS geliştirme", "MVP geliştirme", "Web uygulamaları (React, Next.js)", "Özel yazılım", "API entegrasyonları"] },
       { title: "Tasarım", href: "/web-tasarim", href2: "/e-ticaret", href2Label: "E-ticaret →", line: "Modern, kullanıcı odaklı web siteleri ve e-ticaret arayüzleri tasarlıyoruz.", items: ["Premium web siteleri", "Kurumsal web sitesi", "E-ticaret / online mağaza", "UI / UX tasarımı", "Marka kimliği"] },
-      { title: "Geliştirme", href: "/saas-gelistirme", href2: "/mobil-uygulama", href2Label: "Mobil uygulama →", line: "Web, mobil ve özel yazılım çözümlerini fikirden yayına geliştiriyoruz.", items: ["SaaS geliştirme", "MVP geliştirme", "Web uygulamaları (React, Next.js)", "Mobil uygulamalar (Flutter, iOS, Android)", "Özel yazılım", "API entegrasyonları"] },
       { title: "Otomasyon", href: "/yapay-zeka", line: "Yapay zekâ destekli otomasyonlarla iş süreçlerini hızlandırıyoruz.", items: ["Yapay zekâ çözümleri", "AI ajan geliştirme", "AI otomasyonu"] },
       { title: "Süreklilik", href: "/seo" as string | undefined, href2: undefined as string | undefined, href2Label: undefined as string | undefined, line: "Yayına aldıktan sonra da geliştirmeye ve destek vermeye devam ediyoruz.", items: ["Teknik danışmanlık", "SEO & performans", "Bakım & destek"] },
       { title: "Sosyal Medya", href: "/sosyal-medya", line: "Sosyal medya hesaplarınızı yönetiyor, içerik üretiyor ve organik büyümeyi destekliyoruz.", items: ["Instagram & profil yönetimi", "İçerik üretimi (Reels, video)", "YouTube kanal yönetimi", "Sayfa düzenleme & optimizasyon", "Organik büyüme & görünürlük"] },
@@ -290,10 +290,10 @@ export const enSections: typeof trSections = {
     pricing: {
       title: "Starting prices",
       items: [
-        { name: "Websites", desc: "Purpose-built websites designed around your business", from: "Starting from €500", href: "/en/web-design" },
-        { name: "E-commerce", desc: "Scalable online stores built for growth", from: "Starting from €1,000", href: "/en/ecommerce" },
         { name: "Mobile apps", desc: "From idea to launch-ready mobile products", from: "Starting from €3,000", href: "/en/mobile-apps" },
         { name: "SaaS & MVP", desc: "Product design and development from concept to MVP", from: "Starting from €4,000", href: "/en/saas-development" },
+        { name: "Websites", desc: "Purpose-built websites designed around your business", from: "Starting from €500", href: "/en/web-design" },
+        { name: "E-commerce", desc: "Scalable online stores built for growth", from: "Starting from €1,000", href: "/en/ecommerce" },
       ],
       note: "Every project is scoped individually based on your goals, features and requirements.",
       calcLabel: "Estimate your project →",
@@ -303,8 +303,8 @@ export const enSections: typeof trSections = {
     t2: "one studio",
     lead: "We design, build and automate digital products from idea to launch. Most projects touch several of these disciplines at once — which is exactly why we keep them all under one roof.",
     groups: [
+      { title: "Development", href: "/en/mobile-apps", href2: "/en/saas-development", href2Label: "SaaS & MVP →", line: "We build mobile apps, web apps and custom software from idea to the app stores.", items: ["Mobile apps (iOS, Android)", "AI-powered apps", "SaaS development", "MVP development", "Web applications (React, Next.js)", "Custom software", "API integrations"] },
       { title: "Design", href: "/en/web-design", href2: "/en/ecommerce", href2Label: "E-commerce →", line: "We design modern, user-centred websites and e-commerce storefronts.", items: ["Premium websites", "Corporate websites", "E-commerce / online store", "UI / UX design", "Brand identity"] },
-      { title: "Development", href: "/en/saas-development", href2: "/en/mobile-apps", href2Label: "Mobile apps →", line: "We build web, mobile and custom software from idea to launch.", items: ["SaaS development", "MVP development", "Web applications (React, Next.js)", "Mobile apps (Flutter, iOS, Android)", "Custom software", "API integrations"] },
       { title: "Automation", href: "/en/ai-solutions", line: "We accelerate business processes with AI-powered automation.", items: ["AI solutions", "AI agent development", "AI automation"] },
       { title: "Continuity", href: "/en/seo", href2: undefined, href2Label: undefined, line: "We keep improving and supporting your product after launch.", items: ["Technical consulting", "SEO & performance", "Maintenance & support"] },
       { title: "Social Media", href: "/en/social-media", line: "We manage your social media accounts, produce content and support organic growth.", items: ["Instagram & profile management", "Content production (Reels, video)", "YouTube channel management", "Page setup & optimisation", "Organic growth & visibility"] },

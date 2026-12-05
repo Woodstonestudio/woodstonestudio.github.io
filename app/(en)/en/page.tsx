@@ -32,9 +32,9 @@ export default function HomeEN() {
       <Nav t={enNav} />
       <main>
         <Hero t={enHero} />
-        <QuickAnswers locale="en" />
         <JoVVo t={enSections.jovvo} />
         <ShqipTR t={enSections.shqiptr} />
+        <QuickAnswers locale="en" />
         <Services t={enSections.services} />
         <SalonBand locale="en" />
         <Testimonials t={enSections.testimonials} />

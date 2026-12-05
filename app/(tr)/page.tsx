@@ -31,9 +31,9 @@ export default function Home() {
       <Nav />
       <main>
         <Hero />
-        <QuickAnswers locale="tr" />
         <JoVVo />
         <ShqipTR />
+        <QuickAnswers locale="tr" />
         <Services />
         <SalonBand locale="tr" />
         <Testimonials />
