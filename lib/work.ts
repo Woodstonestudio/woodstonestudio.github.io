@@ -140,6 +140,18 @@ export const workPage: Record<Locale, WorkPageDict> = {
           { label: "App Store", url: "https://apps.apple.com/app/pixel-fox-star-dash/id6838053992" },
         ],
       },
+      {
+        title: "BalkanGez",
+        platform: "Web",
+        desc: "Balkanlar için Türkçe gezi rehberi. Sırbistan'da yaşayan ekibimizin sahada kontrol ettiği vize, ulaşım, para ve gezilecek yer rehberleri; Belgrad etkinlik takvimi ile birlikte.",
+        tags: ["Web sitesi", "İçerik / SEO", "Seyahat"],
+        url: "https://balkangez.com",
+        cta: "Siteyi Gör",
+        img: "/work/balkangez-site.webp",
+        links: [
+          { label: "balkangez.com", url: "https://balkangez.com" },
+        ],
+      },
     ],
     closingTitle: ["Sıradaki proje", "sizinki olsun."],
     closingLead: "Bir web sitesi, online mağaza ya da mobil uygulama fikriniz varsa anlatın; ücretsiz ön görüşmede kapsamı ve maliyeti birlikte netleştirelim.",
@@ -258,6 +270,18 @@ export const workPage: Record<Locale, WorkPageDict> = {
         img: "/work/pixelfox-game.webp",
         links: [
           { label: "App Store", url: "https://apps.apple.com/app/pixel-fox-star-dash/id6838053992" },
+        ],
+      },
+      {
+        title: "BalkanGez",
+        platform: "Web",
+        desc: "A Turkish-language travel guide to the Balkans. Visa, transport, money and sightseeing guides field-checked by our team living in Serbia, plus a Belgrade events calendar.",
+        tags: ["Website", "Content / SEO", "Travel"],
+        url: "https://balkangez.com",
+        cta: "Visit the Site",
+        img: "/work/balkangez-site.webp",
+        links: [
+          { label: "balkangez.com", url: "https://balkangez.com" },
         ],
       },
     ],
