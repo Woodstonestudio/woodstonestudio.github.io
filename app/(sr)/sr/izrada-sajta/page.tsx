@@ -53,11 +53,11 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "Da li radite sa firmama van Beograda?",
-    a: "Da. Naš tim živi u Srbiji i radi sa firmama iz Beograda, Novog Sada, Niša i cele Srbije, kao i iz inostranstva. Ceo posao se obavlja online: dogovor, praćenje izrade i predaja sajta.",
+    a: "Da. Naš tim živi u Srbiji i radi sa firmama iz Beograda, Novog Sada, Niša i cele Srbije, kao i iz inostranstva. Ceo posao se obavlja online, preko mejla i Instagrama.",
   },
   {
-    q: "Na kom jeziku komuniciramo?",
-    a: "Online sastanke držimo na engleskom. Na poruke i mejlove možete pisati i na srpskom, a mi odgovaramo na srpskom ili engleskom. Vaš sajt može biti na srpskom (latinica ili ćirilica) i na drugim jezicima.",
+    q: "Na kom jeziku mogu da vam pišem?",
+    a: "Pišite nam na srpskom ili engleskom. Vaš sajt može biti na srpskom (latinica ili ćirilica) i na drugim jezicima.",
   },
   {
     q: "Kako da vas kontaktiram?",
@@ -196,9 +196,9 @@ export default function Page() {
 
           <h2 className={H2}>Kako radimo</h2>
           <p className={P}>
-            Naš tim živi u Srbiji. Radimo sa firmama iz Beograda, Novog Sada, Niša i cele Srbije, i ceo posao ide online. Online
-            sastanke držimo na engleskom, a na poruke i mejlove odgovaramo i na srpskom. Tokom rada sajt pratite preko linka za
-            pregled sa svog telefona. Pored sajtova, objavljujemo i sopstvene
+            Naš tim živi u Srbiji. Radimo sa firmama iz Beograda, Novog Sada, Niša i cele Srbije, i ceo posao ide online: javite
+            nam se mejlom ili na Instagramu, a mi vam šaljemo pisanu ponudu. Tokom rada sajt pratite preko linka za pregled sa
+            svog telefona. Pored sajtova, objavljujemo i sopstvene
             aplikacije, među njima <a className={LINK} href="https://apps.apple.com/app/balkantr-balkan-languages/id6834079467" target="_blank" rel="noopener noreferrer">BalkanTR</a> za
             učenje srpskog, i turistički vodič <a className={LINK} href="https://balkangez.com" target="_blank" rel="noopener noreferrer">BalkanGez</a>.
           </p>
