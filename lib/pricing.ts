@@ -147,3 +147,17 @@ export function formatMoney(n: number, locale: Locale): string {
   if (locale === "tr") return `${n.toLocaleString("tr-TR")} ₺`;
   return `€${n.toLocaleString("en-US")}`;
 }
+
+/**
+ * Sırbistan fiyatları (EUR) — yalnız /sr/izrada-sajta sayfasında kullanılır.
+ * Aralık 2026 piyasa kontrolü: tanıtım sitesi ortancası ~280 €, ajans paketleri ~500 €'dan,
+ * web mağaza 700 €+, bakım ayda ~25–35 €. Konum: serbest çalışandan üstte, ajansla aynı bantta.
+ */
+export const SR_BASE: Record<"landing" | "corporate" | "ecommerce" | "booking" | "mobile", Range> = {
+  landing: { min: 350, max: 600 },
+  corporate: { min: 550, max: 950 },
+  ecommerce: { min: 900, max: 1800 },
+  booking: { min: 300, max: 550 },
+  mobile: { min: 1200, max: 6000 },
+};
+export const SR_CARE_MONTHLY: Range = { min: 30, max: 80 };
