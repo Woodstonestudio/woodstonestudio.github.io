@@ -9,6 +9,8 @@ import { useRef, useState } from "react";
  * sonuç burada gösterilir. Her analiz panele "Talepler" olarak düşer.
  */
 const AUDIT_ENDPOINT = "https://woodstonestudio-growth.vercel.app/api/audit";
+// Sonuç ekranındaki "Teklif isteyin": formu tekrar doldurtmadan, analizde verilen bilgilerle tek tıkla talep
+const LEAD_ENDPOINT = "https://woodstonestudio-growth.vercel.app/api/lead";
 
 type Locale = "tr" | "en";
 
@@ -52,6 +54,10 @@ const T = {
     clean: "Temel kontroller temiz görünüyor. Bir sonraki adım içerik ve Google görünürlüğü — bunun için de yardımcı olabiliriz.",
     cta: "Bunları bizim düzeltmemizi ister misiniz?",
     ctaBtn: "Teklif isteyin",
+    quoteSending: "Gönderiliyor…",
+    quoteDone: "Talebiniz alındı. Bu analizdeki sorunlar için size e-postayla dönüş yapacağız.",
+    quoteErr: "Gönderilemedi. İletişim formundan yazabilirsiniz:",
+    quoteFormLink: "iletişim formu",
     again: "Başka bir site analiz et",
     emailed: "Raporun bir kopyası e-postanıza gönderildi.",
     aiTitle: "Google ve yapay zekâ erişimi",
@@ -79,6 +85,10 @@ const T = {
     clean: "Basic checks look clean. The next step is content and Google visibility — we can help with that too.",
     cta: "Want us to fix these for you?",
     ctaBtn: "Request a quote",
+    quoteSending: "Sending…",
+    quoteDone: "Request received. We will get back to you by email about the issues in this audit.",
+    quoteErr: "Could not send. You can write to us via the contact form:",
+    quoteFormLink: "contact form",
     again: "Audit another site",
     emailed: "A copy of the report has been sent to your email.",
     aiTitle: "Google and AI access",
@@ -111,6 +121,8 @@ export function SiteAudit({ locale = "tr" }: { locale?: Locale }) {
   const [state, setState] = useState<"idle" | "running" | "done" | "err" | "limited" | "invalid">("idle");
   const [result, setResult] = useState<AuditResult | null>(null);
   const [emailed, setEmailed] = useState(false);
+  const [quote, setQuote] = useState<"idle" | "sending" | "done" | "err">("idle");
+  const sent = useRef<{ email: string; name: string } | null>(null);
   const contactHref = locale === "tr" ? "/?service=web#contact" : "/en?service=web#contact";
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
@@ -131,6 +143,8 @@ export function SiteAudit({ locale = "tr" }: { locale?: Locale }) {
       return;
     }
     setState("running");
+    setQuote("idle");
+    sent.current = { email: body.email, name: body.name };
     try {
       const r = await fetch(AUDIT_ENDPOINT, {
         method: "POST",
@@ -147,6 +161,43 @@ export function SiteAudit({ locale = "tr" }: { locale?: Locale }) {
       setState(r.status === 429 ? "limited" : r.status === 400 ? "invalid" : "err");
     } catch {
       setState("err");
+    }
+  }
+
+  async function requestQuote() {
+    if (!result || !sent.current) return;
+    const issueCount = result.items.filter((i) => i.severity === "bad" || i.severity === "warn").length;
+    const top = result.items
+      .filter((i) => i.severity === "bad" || i.severity === "warn")
+      .slice(0, 5)
+      .map((i) => "- " + i.label)
+      .join("\n");
+    const { email, name } = sent.current;
+    const message =
+      (locale === "tr"
+        ? `Site analizi sonrası teklif talebi.\nSite: ${result.url}\nSağlık puanı: ${result.health}/100 (${result.grade}), ${issueCount} sorun.`
+        : `Quote request after the site audit.\nSite: ${result.url}\nHealth score: ${result.health}/100 (${result.grade}), ${issueCount} issues.`) +
+      (top ? "\n" + top : "");
+    setQuote("sending");
+    try {
+      const r = await fetch(LEAD_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: name.length >= 2 ? name : email.split("@")[0] || email,
+          email,
+          service: "site-analizi",
+          message,
+          locale,
+          pageUrl: window.location.href,
+          consent: true,
+          website: "",
+          elapsedMs: Date.now() - openedAt.current,
+        }),
+      });
+      setQuote(r.ok ? "done" : "err");
+    } catch {
+      setQuote("err");
     }
   }
 
@@ -284,14 +335,19 @@ export function SiteAudit({ locale = "tr" }: { locale?: Locale }) {
 
         <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-line pt-6">
           <p className="text-[16px] text-bone">{t.cta}</p>
-          <a href={contactHref} className={BTN}>
-            {t.ctaBtn} <span aria-hidden>→</span>
-          </a>
+          {quote === "done" ? (
+            <p className="text-[14px] leading-[1.6] text-[#4E7D4A]" role="status">{t.quoteDone}</p>
+          ) : (
+            <button type="button" onClick={requestQuote} disabled={quote === "sending"} className={BTN}>
+              {quote === "sending" ? t.quoteSending : t.ctaBtn} <span aria-hidden>→</span>
+            </button>
+          )}
           <button
             type="button"
             onClick={() => {
               setResult(null);
               setState("idle");
+              setQuote("idle");
               openedAt.current = Date.now();
             }}
             className="text-[14px] text-gray-warm underline-offset-4 hover:underline"
@@ -299,6 +355,12 @@ export function SiteAudit({ locale = "tr" }: { locale?: Locale }) {
             {t.again}
           </button>
         </div>
+        {quote === "err" && (
+          <p className="mt-4 text-[14px] leading-[1.6] text-[#8a3a2a]" role="alert">
+            {t.quoteErr}{" "}
+            <a className="underline" href={contactHref}>{t.quoteFormLink}</a>
+          </p>
+        )}
         <p className="mt-4 text-[13px] leading-[1.6] text-gray-warm">
           {emailed ? `${t.emailed} ` : ""}
           {t.note}

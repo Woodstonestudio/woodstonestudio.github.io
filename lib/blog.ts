@@ -69,6 +69,7 @@ const handwrittenPosts: BlogPost[] = [
     relatedService: "seo",
     locales: ["tr", "en"],
     date: "2026-12-17",
+    updated: "2026-12-18",
     readMin: 5,
     category: { tr: "SEO", en: "SEO" },
     title: {
@@ -90,7 +91,7 @@ const handwrittenPosts: BlogPost[] = [
         { type: "ul", items: [
           "Ocak 2027 güncellemesi: 16 Aralık 2026'da [Google Arama Durum Panosu'nda](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp) önceden duyuruldu. Google, sistemlerinin içeriği (tazelik dahil) değerlendirme biçimini iyileştirdiğini, bunun özellikle uzun ve karmaşık sorularda önemli olduğunu söylüyor.",
           "Kapsam: Google Arama'nın kullanıldığı tüm ülkeler ve diller, yani Türkiye ve Türkçe aramalar da dahil.",
-          "Aralık 2026 güncellemesi: 2 Aralık'ta başladı ve [tamamlanması 3 haftayı bulabilir](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). Bu yazının yayımlandığı gün hâlâ sürüyordu.",
+          "Aralık 2026 güncellemesi: 2 Aralık'ta başladı ve [tamamlanması 3 haftayı bulabilir](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). [18 Aralık 2026'da tamamlandı](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X).",
           "Belli olmayan: Ocak güncellemesinin kesin başlangıç günü ve tazeliğin sıralamada ne kadar ağırlık taşıyacağı açıklanmadı.",
         ] },
         { type: "h2", text: "Tazelik, tarihi değiştirmek demek değil" },
@@ -122,7 +123,7 @@ const handwrittenPosts: BlogPost[] = [
           "Müşterilerin size gerçekten sorduğu uzun soruları toplayın ve ilgili sayfada açıkça cevaplayın. Örneğin: \"Pazar günü açık, çocuk saçı kesen kuaför var mı?\"",
         ] },
         { type: "h2", text: "Sıralamanız değişirse" },
-        { type: "p", text: "Aralık güncellemesi sürerken iniş çıkış görmeniz normal. [Google'ın çekirdek güncelleme rehberi](https://developers.google.com/search/updates/core-updates) şu sırayı öneriyor:" },
+        { type: "p", text: "Güncelleme sürerken ve bittikten sonraki ilk günlerde iniş çıkış görmeniz normal. [Google'ın çekirdek güncelleme rehberi](https://developers.google.com/search/updates/core-updates) şu sırayı öneriyor:" },
         { type: "ul", items: [
           "Güncellemenin bittiğini Durum Panosu'ndan doğrulayın, sonra en az bir tam hafta bekleyin.",
           "Search Console'da güncelleme bittikten sonraki haftayı, başlamadan önceki haftayla karşılaştırın.",
@@ -140,7 +141,7 @@ const handwrittenPosts: BlogPost[] = [
         { type: "ul", items: [
           "January 2027 update: pre-announced on 16 December 2026 on the [Google Search Status Dashboard](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp). Google says it is improving how its systems evaluate content, including freshness, and that this matters especially for longer, more complex questions.",
           "Scope: every country and language where Google Search is available.",
-          "December 2026 update: started on 2 December and [may take up to 3 weeks to complete](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). It was still rolling out on the day this article was published.",
+          "December 2026 update: started on 2 December and [may take up to 3 weeks to complete](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X). It [completed on 18 December 2026](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X).",
           "Still unknown: the exact start day of the January update, and how much weight freshness will carry in rankings.",
         ] },
         { type: "h2", text: "Freshness does not mean changing the date" },
@@ -172,7 +173,7 @@ const handwrittenPosts: BlogPost[] = [
           "Collect the long questions customers really ask you and answer them clearly on the relevant page. For example: \"Is there a hairdresser open on Sunday that cuts children's hair?\"",
         ] },
         { type: "h2", text: "If your rankings change" },
-        { type: "p", text: "Ups and downs are normal while the December update is rolling out. [Google's core update guide](https://developers.google.com/search/updates/core-updates) recommends this order:" },
+        { type: "p", text: "Ups and downs are normal while an update is rolling out and in the first days after it ends. [Google's core update guide](https://developers.google.com/search/updates/core-updates) recommends this order:" },
         { type: "ul", items: [
           "Confirm on the Status Dashboard that the update has finished, then wait at least one full week.",
           "In Search Console, compare the week after the update finished with the week before it started.",
