@@ -43,9 +43,9 @@ export const izmirTR: ServiceContent = {
     { title: "Kurumsal web sitesi", desc: "Bayraklı ve Konak'taki ofisler, danışmanlık ve hukuk büroları, mimarlık ve mühendislik firmaları için güven veren, hızlı, 5–10 sayfalık kurumsal siteler." },
     { title: "Turizm ve doğrudan rezervasyon", desc: "Çeşme, Urla, Seferihisar ve Foça'daki otel, pansiyon, butik otel ve bağ evleri için rezervasyon alan, çok dilli siteler. Her doğrudan rezervasyon, platform komisyonundan kurtarılan paradır." },
     { title: "Üretici ve ihracatçılar için İngilizce site", desc: "Atatürk OSB, Kemalpaşa OSB ve Gaziemir Serbest Bölge'deki üreticiler için yabancı alıcının aradığı bilgiyi (ürün, kapasite, sertifika, iletişim) veren Türkçe-İngilizce siteler." },
-    { title: "Salon ve klinikler için randevu", desc: "Karşıyaka, Bornova ve Buca'daki kuaför, güzellik salonu ve diş klinikleri için komisyonsuz online randevu, Google İşletme Profili düzeni ve yorum toplama." },
+    { title: "Salonlar için randevu", desc: "Karşıyaka, Bornova ve Buca'daki kuaför ve güzellik salonları için komisyonsuz online randevu, Google İşletme Profili düzeni ve yorum toplama." },
     { title: "E-ticaret", desc: "Kendi markasıyla satış yapmak isteyen İzmirli üretici ve butikler için ödeme altyapılı online mağaza; Trendyol ve Hepsiburada'ya bağımlılığı azaltan kendi kanalınız." },
-    { title: "Google'da yerel görünürlük", desc: "\"Bornova diş kliniği\", \"Alsancak kafe\", \"Çeşme butik otel\" gibi semt ve sektör aramalarında görünmek için teknik SEO, yerel sayfalar ve Google İşletme Profili uyumu." },
+    { title: "Google'da yerel görünürlük", desc: "\"Bornova kuaför\", \"Alsancak kafe\", \"Çeşme butik otel\" gibi semt ve sektör aramalarında görünmek için teknik SEO, yerel sayfalar ve Google İşletme Profili uyumu." },
   ],
   processTitle: ["Nasıl", "ilerliyoruz?"],
   process: [
@@ -64,7 +64,7 @@ export const izmirTR: ServiceContent = {
       ul: [
         "Tek sayfalık tanıtım sitesi (landing): 15.000–25.000 TL",
         "Kurumsal web sitesi (5–10 sayfa): 30.000–50.000 TL",
-        "Salon veya klinik sitesi + online randevu: 20.000–35.000 TL",
+        "Salon sitesi + online randevu: 20.000–35.000 TL",
         "E-ticaret sitesi: 50.000–100.000 TL",
         "Yayın sonrası bakım ve güncelleme: aylık 2.500 TL'den",
       ],
@@ -118,7 +118,6 @@ export const izmirTR: ServiceContent = {
     { label: "Ücretsiz site analizi", href: "/site-analizi" },
     { label: "Otel ve pansiyon web sitesi", href: "/otel-pansiyon-web-sitesi" },
     { label: "Salonlar için randevu paketi", href: "/randevu-sistemi" },
-    { label: "Diş kliniği web sitesi", href: "/dis-klinigi-web-sitesi" },
     { label: "E-ticaret sitesi", href: "/e-ticaret" },
     { label: "Çalışmalarımız", href: "/calismalar" },
   ],

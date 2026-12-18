@@ -64,7 +64,6 @@ const PRICE_FROM: Record<string, ProjectKey> = {
   "/mobil-uygulama": "mobile",
   "/saas-gelistirme": "saas",
   "/randevu-sistemi": "booking",
-  "/dis-klinigi-web-sitesi": "booking",
   "/izmir-web-tasarim": "landing",
 };
 const CURRENCY = { tr: "TRY", en: "EUR" } as const;
@@ -107,7 +106,6 @@ const SERVICE_KEY: Record<string, string> = {
   "/seo": "seo",
   "/sosyal-medya": "social",
   "/randevu-sistemi": "booking",
-  "/dis-klinigi-web-sitesi": "web",
   "/otel-pansiyon-web-sitesi": "web",
   "/izmir-web-tasarim": "web",
 };

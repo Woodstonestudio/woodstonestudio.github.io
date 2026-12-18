@@ -15,7 +15,7 @@ const C: Record<Locale, { eyebrow: string; title: string; items: { q: string; a:
     items: [
       {
         q: "WoodstoneStudio ne yapar?",
-        a: "WoodstoneStudio; web siteleri, iOS ve Android uygulamaları, e-ticaret siteleri ve SEO hizmetleri geliştiren bağımsız bir dijital ürün stüdyosudur. Klinik, salon, spor salonu, otel ve yerel işletmeler için hızlı ve Google'da bulunan siteler kuruyoruz.",
+        a: "WoodstoneStudio; web siteleri, iOS ve Android uygulamaları, e-ticaret siteleri ve SEO hizmetleri geliştiren bağımsız bir dijital ürün stüdyosudur. Salon, spor salonu, otel ve yerel işletmeler için hızlı ve Google'da bulunan siteler kuruyoruz.",
       },
       {
         q: "Bir web sitesi ne kadar sürede yayına çıkar?",
@@ -33,7 +33,7 @@ const C: Record<Locale, { eyebrow: string; title: string; items: { q: string; a:
     items: [
       {
         q: "What does WoodstoneStudio do?",
-        a: "WoodstoneStudio is an independent digital product studio that builds websites, iOS and Android apps, e-commerce sites and SEO. We build fast, findable sites for clinics, salons, gyms, hotels and local businesses.",
+        a: "WoodstoneStudio is an independent digital product studio that builds websites, iOS and Android apps, e-commerce sites and SEO. We build fast, findable sites for salons, gyms, hotels and local businesses.",
       },
       {
         q: "How long does a website take to launch?",
