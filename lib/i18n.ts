@@ -70,8 +70,8 @@ export const enNav = {
 
 export const trHero = {
   eyebrow: "Dijital Teknoloji Stüdyosu",
-  titleLine1: "Fikrinizi ürüne,",
-  titleLine2: "işinizi dijitale taşıyoruz",
+  titleLine1: "Fikrinizi görüyoruz.",
+  titleLine2: "Gerisini biz yaparız.",
   strip1: "Tasarım · Yazılım",
   strip2: "Otomasyon",
   lead: "WoodstoneStudio; mobil uygulamalar, yapay zekâ destekli ürünler, web uygulamaları, web siteleri ve özel yazılım geliştiren bağımsız bir dijital teknoloji stüdyosudur. App Store ve Google Play'de yayında olan kendi uygulamalarımız da var. Hepsini bir ürün ekibinin titizliğiyle tasarlıyor ve geliştiriyoruz.",
@@ -81,8 +81,8 @@ export const trHero = {
 
 export const enHero = {
   eyebrow: "Digital Technology Studio",
-  titleLine1: "We turn your idea into a product,",
-  titleLine2: "your business into digital",
+  titleLine1: "We see your idea.",
+  titleLine2: "We build the rest.",
   strip1: "Design · Software",
   strip2: "Automation",
   lead: "WoodstoneStudio is an independent digital technology studio that builds mobile apps, AI-powered products, web applications, websites and custom software, with its own apps live on the App Store and Google Play — all designed and built with the discipline of a product team.",

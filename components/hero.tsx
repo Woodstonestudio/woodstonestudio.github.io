@@ -1,4 +1,4 @@
-import { MacBook } from "@/components/mockups/macbook";
+import { ChameleonEyes } from "@/components/chameleon-eyes";
 import { trHero, type HeroDict } from "@/lib/i18n";
 
 /**
@@ -62,25 +62,9 @@ export function Hero({ t = trHero }: { t?: HeroDict }) {
           </div>
         </div>
 
-        <div className="hidden md:block">
-          <MacBook>
-            {/* Görsel yalnızca md+ ekranlarda görünüyor; mobilde 1 piksellik boş görsel
-                indirilir, kapak görseli mobil bant genişliğini harcamaz. Masaüstünde
-                yüksek öncelikle, gecikmesiz yüklenir. */}
-            <picture>
-              <source media="(max-width: 767px)" srcSet="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
-              <img
-                src="/work/crossfit-bahcesehir.webp"
-                alt="CrossFit Bahçeşehir web sitesi"
-                width={1600}
-                height={726}
-                fetchPriority="high"
-                loading="eager"
-                decoding="async"
-                className="h-full w-full object-cover object-left-top"
-              />
-            </picture>
-          </MacBook>
+        <div className="flex justify-center lg:justify-end">
+          {/* Bukalemun maskotu: gözler ziyaretçiyi takip eder. H1 LCP olarak kalır; görsel hafif (~90 KB). */}
+          <ChameleonEyes className="h-auto w-full max-w-[300px] sm:max-w-[380px] lg:max-w-[460px]" />
         </div>
       </div>
 
