@@ -11,6 +11,8 @@ import { useEffect, useRef, useState } from "react";
  * 3) Aynı site 7 gün içinde tekrar taranırsa kayıtlı sonuç döner; yeniden tarama yok.
  */
 const API = "https://woodstonestudio-growth.vercel.app/api/scan";
+// Sonuçtaki "Teklif isteyin": sayfadan ayrılmadan, tarama özetiyle birlikte talep gönderir
+const LEAD_API = "https://woodstonestudio-growth.vercel.app/api/lead";
 
 type Locale = "tr" | "en";
 type Status = "pass" | "partial" | "fail" | "na" | "unknown";
@@ -137,6 +139,14 @@ const T = {
     ctaLead: "Kritik ve önemli maddelerin çoğu birkaç günde, mevcut siteyi bozmadan düzelir.",
     ctaQuote: "Teklif isteyin",
     ctaWa: "Instagram'dan yazın",
+    quoteLead: "E-postanızı bırakın; bu taramadaki sorunlar için size teklifle dönelim.",
+    quoteConsent: "Teklif için benimle iletişime geçilmesini kabul ediyorum.",
+    quoteSend: "Teklif iste",
+    quoteSending: "Gönderiliyor…",
+    quoteDone: "Talebiniz alındı. Bu taramadaki sorunlar için size e-postayla dönüş yapacağız.",
+    quoteInvalid: "Geçerli bir e-posta ve onay gerekli.",
+    quoteErr: "Gönderilemedi. İletişim formundan yazabilirsiniz:",
+    quoteFormLink: "iletişim formu",
     scannedAt: "Tarama",
   },
   en: {
@@ -201,6 +211,14 @@ const T = {
     ctaLead: "Most critical and important items are fixed within days without breaking the current site.",
     ctaQuote: "Request a quote",
     ctaWa: "Message us on Instagram",
+    quoteLead: "Leave your email and we will get back to you with a quote for the issues in this scan.",
+    quoteConsent: "I agree to be contacted about a quote.",
+    quoteSend: "Request quote",
+    quoteSending: "Sending…",
+    quoteDone: "Request received. We will get back to you by email about the issues in this scan.",
+    quoteInvalid: "A valid email and consent are required.",
+    quoteErr: "Could not send. You can write to us via the contact form:",
+    quoteFormLink: "contact form",
     scannedAt: "Scanned",
   },
 } as const;
@@ -269,6 +287,8 @@ export function SiteScan({ locale = "tr" }: { locale?: Locale }) {
   const [lastUrl, setLastUrl] = useState("");
   const [unlockState, setUnlockState] = useState<"idle" | "sending" | "invalid" | "error">("idle");
   const [flash, setFlash] = useState<string | null>(null);
+  const [quote, setQuote] = useState<"closed" | "open" | "sending" | "done" | "invalid" | "error">("closed");
+  const knownEmail = useRef<{ email: string; name: string } | null>(null);
   const contactHref = locale === "tr" ? "/?service=web#contact" : "/en?service=web#contact";
 
   // Paylaşılan rapor linki (?r=…)
@@ -355,6 +375,7 @@ export function SiteScan({ locale = "tr" }: { locale?: Locale }) {
       return;
     }
     setUnlockState("sending");
+    knownEmail.current = { email, name: String(f.get("name") ?? "").trim() };
     try {
       const r = await fetch(API, {
         method: "POST",
@@ -383,7 +404,56 @@ export function SiteScan({ locale = "tr" }: { locale?: Locale }) {
     }
   }
 
+  async function sendQuote(email: string, name: string) {
+    if (!v) return;
+    const r0 = v.result;
+    const message =
+      (locale === "tr"
+        ? `Site taraması sonrası teklif talebi.\nSite: ${r0.url}\nPuan: ${r0.score ?? "–"}/100 · ${r0.counts.fail} başarısız, ${r0.counts.partial} kısmi sinyal.`
+        : `Quote request after the site scan.\nSite: ${r0.url}\nScore: ${r0.score ?? "–"}/100 · ${r0.counts.fail} failed, ${r0.counts.partial} partial signals.`) +
+      `\nRapor: ${window.location.origin}${window.location.pathname}?r=${v.scanId}`;
+    setQuote("sending");
+    try {
+      const res = await fetch(LEAD_API, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: name.length >= 2 ? name : email.split("@")[0] || email,
+          email,
+          service: "site-analizi",
+          message,
+          locale,
+          pageUrl: window.location.href,
+          consent: true,
+          website: "",
+          elapsedMs: Date.now() - openedAt.current,
+        }),
+      });
+      setQuote(res.ok ? "done" : "error");
+    } catch {
+      setQuote("error");
+    }
+  }
+
+  function onQuoteClick() {
+    if (knownEmail.current) void sendQuote(knownEmail.current.email, knownEmail.current.name);
+    else setQuote("open");
+  }
+
+  function onQuoteSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const f = new FormData(e.currentTarget);
+    const email = String(f.get("email") ?? "").trim();
+    if (f.get("consent") !== "on" || !/^\S+@\S+\.\S+$/.test(email)) {
+      setQuote("invalid");
+      return;
+    }
+    knownEmail.current = { email, name: "" };
+    void sendQuote(email, "");
+  }
+
   function reset() {
+    setQuote("closed");
     setV(null);
     setPhase("idle");
     openedAt.current = Date.now();
@@ -764,10 +834,48 @@ export function SiteScan({ locale = "tr" }: { locale?: Locale }) {
           <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#F3F0EA] px-6 py-3 text-sm font-medium text-[#26231E] transition-transform hover:-translate-y-px">
             {t.ctaWa} →
           </a>
-          <a href={contactHref} className="inline-flex items-center gap-2 rounded-full border border-[#F3F0EA]/30 px-6 py-3 text-sm text-[#F3F0EA] transition-colors hover:border-[#F3F0EA]/60">
-            {t.ctaQuote}
-          </a>
+          {(quote === "closed" || quote === "sending") && (
+            <button
+              type="button"
+              onClick={onQuoteClick}
+              disabled={quote === "sending"}
+              className="inline-flex items-center gap-2 rounded-full border border-[#F3F0EA]/30 px-6 py-3 text-sm text-[#F3F0EA] transition-colors hover:border-[#F3F0EA]/60 disabled:opacity-60"
+            >
+              {quote === "sending" ? t.quoteSending : t.ctaQuote}
+            </button>
+          )}
         </div>
+        {(quote === "open" || quote === "invalid") && (
+          <form onSubmit={onQuoteSubmit} className="mt-5 border-t border-[#F3F0EA]/15 pt-5" noValidate>
+            <p className="text-[14px] leading-[1.7] text-[#F3F0EA]/80">{t.quoteLead}</p>
+            <div className="mt-3 flex flex-col gap-3 sm:flex-row">
+              <input
+                name="email"
+                type="email"
+                required
+                autoComplete="email"
+                placeholder={t.email + " *"}
+                aria-label={t.email}
+                className="w-full flex-1 rounded-full border border-[#F3F0EA]/30 bg-transparent px-5 py-3 text-[15px] text-[#F3F0EA] placeholder:text-[#F3F0EA]/50 focus:border-[#F3F0EA]/70 focus:outline-none"
+              />
+              <button type="submit" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#F3F0EA] px-6 py-3 text-sm font-medium text-[#26231E]">
+                {t.quoteSend} →
+              </button>
+            </div>
+            <label className="mt-3 flex items-start gap-3 text-[13px] leading-[1.6] text-[#F3F0EA]/70">
+              <input name="consent" type="checkbox" required className="mt-1 h-4 w-4 accent-[#F3F0EA]" />
+              <span>{t.quoteConsent}</span>
+            </label>
+            {quote === "invalid" && <p className="mt-2 text-[13px] text-[#F0B8A8]">{t.quoteInvalid}</p>}
+          </form>
+        )}
+        {quote === "done" && <p className="mt-5 text-[14px] leading-[1.7] text-[#BFE3C4]" role="status">{t.quoteDone}</p>}
+        {quote === "error" && (
+          <p className="mt-5 text-[14px] leading-[1.7] text-[#F0B8A8]" role="alert">
+            {t.quoteErr}{" "}
+            <a className="underline" href={contactHref}>{t.quoteFormLink}</a>
+          </p>
+        )}
       </div>
     </div>
   );
