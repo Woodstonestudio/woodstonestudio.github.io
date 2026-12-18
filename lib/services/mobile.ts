@@ -10,10 +10,13 @@ export const mobileTR: ServiceContent = {
   slug: alternates.tr,
   alternates,
   meta: {
-    title: "Mobil Uygulama Geliştirme — iOS ve Android",
+    title: "Mobil Uygulama Yaptırma ve Fiyatları — iOS ve Android",
     description:
-      "Mobil uygulama geliştirme stüdyosu. Flutter ile tek kod tabanından iOS ve Android uygulamalar; App Store ve Google Play yayını dahil. Ücretsiz ön görüşme.",
+      "Mobil uygulama yaptırma: fiyatlar 150.000 ₺'den başlar. Flutter ile tek kod tabanından iOS ve Android uygulama; App Store ve Google Play yayını dahil. Ücretsiz ön görüşme.",
     keywords: [
+      "mobil uygulama yaptırma",
+      "mobil uygulama yaptırma fiyatları",
+      "mobil uygulama fiyatları",
       "mobil uygulama yaptırmak",
       "mobil uygulama geliştirme firması",
       "mobil uygulama yapan firmalar",
@@ -25,7 +28,7 @@ export const mobileTR: ServiceContent = {
     ],
   },
   eyebrow: "Mobil Uygulama · iOS & Android",
-  h1: ["Mobil uygulama:", "fikirden mağazaya"],
+  h1: ["Mobil uygulama yaptırma:", "fikirden mağazaya"],
   lead: "WoodstoneStudio, Türkiye ve yurt dışındaki müşterilerle uzaktan çalışan bir dijital teknoloji stüdyosudur. Flutter ile tek kod tabanından iOS ve Android uygulamalar geliştiriyor; tasarımdan App Store ve Google Play yayınına kadar tüm süreci üstleniyoruz. Kendi uygulamalarımız mağazalarda yayında — süreci yaşayarak biliyoruz.",
   ctaPrimary: "Ücretsiz Ön Görüşme",
   ctaSecondary: "Çalışmaları Görün",
@@ -48,6 +51,7 @@ export const mobileTR: ServiceContent = {
   ],
   faqTitle: ["Sık sorulan", "sorular"],
   faq: [
+    { q: "Mobil uygulama yaptırma fiyatları ne kadar?", a: "WoodstoneStudio'da mobil uygulama projeleri 150.000 ₺'den başlar. Kesin fiyat ekran ve özellik sayısına, sunucu ihtiyacına ve entegrasyonlara göre değişir; ücretsiz ön görüşmede kapsamı netleştirip yazılı teklif veriyoruz. Fiyat hesaplama aracımızla kabaca bir bütçe de görebilirsiniz." },
     { q: "Mobil uygulama yaptırmak ne kadar sürer?", a: "Basit bir MVP 4–6 hafta, orta ölçekli bir uygulama 2–3 ay sürer. Kapsama göre ön görüşmede net bir takvim veriyoruz." },
     { q: "Uygulama hem iOS hem Android'de çalışır mı?", a: "Evet. Flutter ile tek kod tabanından her iki platforma yayın yapıyoruz; ayrı ayrı geliştirme maliyetine göre çok daha ekonomiktir." },
     { q: "App Store ve Google Play yayınını siz mi yapıyorsunuz?", a: "Evet. Başvuru, mağaza metinleri, görseller ve inceleme sürecini biz yönetiyoruz. Kendi uygulamalarımızı yayınladığımız için süreci iyi biliyoruz." },
@@ -63,6 +67,27 @@ export const mobileTR: ServiceContent = {
   areaServed: "Türkiye, Avrupa ve dünya geneli",
   guideEyebrow: "Mobil uygulama rehberi",
   guide: [
+    {
+      h: "Mobil uygulama yaptırma fiyatları (2026)",
+      p: [
+        "WoodstoneStudio'da mobil uygulama projeleri 150.000 ₺'den başlar. Bu tutar iOS ve Android için tek kod tabanıyla geliştirilen, yayına hazır bir ilk sürümü (MVP) kapsar; tasarım, geliştirme, test ve App Store / Google Play başvurusu dahildir.",
+        "Fiyatı asıl belirleyen, uygulamanın ne yaptığıdır. Teklif verirken şunlara bakıyoruz:",
+      ],
+      ul: [
+        "Ekran ve özellik sayısı: Her ekran tasarım, geliştirme ve test demektir.",
+        "Sunucu tarafı: Kullanıcı hesabı, veri saklama, bildirim veya ödeme varsa arka uç (backend) gerekir; bu, bütçenin en büyük kalemlerinden biridir.",
+        "Entegrasyonlar: Ödeme, abonelik, harita, yapay zekâ ve reklam ağları ek geliştirme süresi getirir.",
+        "Tasarım seviyesi: Standart bileşenler mi, markaya özel animasyonlu bir arayüz mü?",
+        "Süre: Basit bir MVP 4–6 hafta, orta ölçekli bir uygulama 2–3 ay sürer.",
+      ],
+    },
+    {
+      h: "Fiyata dahil olmayan giderler",
+      p: [
+        "Uygulama yayına çıktıktan sonra da bazı giderler olur; teklifleri karşılaştırırken bunları da hesaba katın. Apple Developer hesabı yıllık 99 USD, Google Play geliştirici hesabı tek seferlik 25 USD'dir. Uygulama içi satış ve aboneliklerde mağazalar komisyon alır. Sunucu, depolama ve yapay zekâ servislerinin maliyeti kullanıcı sayısıyla artar; iOS ve Android'in yıllık güncellemelerine uyum için bakım bütçesi ayırmak gerekir.",
+        "Teklifimizde nelerin dahil olduğunu ve olmadığını yazılı olarak belirtiyoruz; sürpriz maliyet çıkmaması için yayın sonrası giderleri de baştan konuşuyoruz.",
+      ],
+    },
     {
       h: "Mobil uygulama mı, mobil uyumlu web sitesi mi?",
       p: [
@@ -137,6 +162,7 @@ export const mobileTR: ServiceContent = {
   relatedTitle: "İlgili hizmetler ve yazılar",
   related: [
     { label: "Mobil uygulama ne kadar tutar?", href: "/blog/mobil-uygulama-maliyeti" },
+    { label: "Fiyat hesaplama aracı", href: "/fiyat-hesaplama" },
     { label: "MVP nedir?", href: "/blog/mvp-nedir" },
     { label: "SaaS geliştirme", href: "/saas-gelistirme" },
     { label: "Yapay zekâ çözümleri", href: "/yapay-zeka" },
