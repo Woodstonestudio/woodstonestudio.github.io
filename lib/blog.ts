@@ -527,7 +527,7 @@ const handwrittenPosts: BlogPost[] = [
       en: "What drives the cost of a mobile app? Rough budget ranges by complexity, the hidden costs after launch, and realistic ways to keep your budget small.",
     },
     answer: {
-      tr: "Bir mobil uygulamanın maliyeti ekran ve özellik sayısına, platforma, sunucu ihtiyacına ve entegrasyonlara göre değişir. WoodstoneStudio'da mobil uygulama projeleri 150.000 ₺'den başlar; Flutter gibi çapraz platform teknolojiler tek kod tabanıyla iOS ve Android'e çıkarak maliyeti düşürür. Mağaza hesapları, sunucu ve bakım gibi yayın sonrası giderleri de bütçeye ekleyin.",
+      tr: "Bir mobil uygulamanın maliyeti ekran ve özellik sayısına, platforma, sunucu ihtiyacına ve entegrasyonlara göre değişir. WoodstoneStudio'da basit bir mobil uygulama 60.000 ₺'den, üyelik ve sunucu içeren bir MVP 150.000 ₺'den başlar; Flutter gibi çapraz platform teknolojiler tek kod tabanıyla iOS ve Android'e çıkarak maliyeti düşürür. Mağaza hesapları, sunucu ve bakım gibi yayın sonrası giderleri de bütçeye ekleyin.",
       en: "The cost of a mobile app depends on the number of screens and features, the platforms, backend needs and integrations. At WoodstoneStudio mobile app projects start from €3,000; cross-platform tools like Flutter cut the cost by shipping to iOS and Android from one codebase. Add post-launch costs such as store accounts, servers and maintenance to your budget.",
     },
     body: {

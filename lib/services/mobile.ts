@@ -12,7 +12,7 @@ export const mobileTR: ServiceContent = {
   meta: {
     title: "Mobil Uygulama Yaptırma ve Fiyatları — iOS ve Android",
     description:
-      "Mobil uygulama yaptırma: fiyatlar 150.000 ₺'den başlar. Flutter ile tek kod tabanından iOS ve Android uygulama; App Store ve Google Play yayını dahil. Ücretsiz ön görüşme.",
+      "Mobil uygulama yaptırma: fiyatlar 60.000 ₺'den başlar. Flutter ile tek kod tabanından iOS ve Android uygulama; App Store ve Google Play yayını dahil. Ücretsiz ön görüşme.",
     keywords: [
       "mobil uygulama yaptırma",
       "mobil uygulama yaptırma fiyatları",
@@ -51,7 +51,7 @@ export const mobileTR: ServiceContent = {
   ],
   faqTitle: ["Sık sorulan", "sorular"],
   faq: [
-    { q: "Mobil uygulama yaptırma fiyatları ne kadar?", a: "WoodstoneStudio'da mobil uygulama projeleri 150.000 ₺'den başlar. Kesin fiyat ekran ve özellik sayısına, sunucu ihtiyacına ve entegrasyonlara göre değişir; ücretsiz ön görüşmede kapsamı netleştirip yazılı teklif veriyoruz. Fiyat hesaplama aracımızla kabaca bir bütçe de görebilirsiniz." },
+    { q: "Mobil uygulama yaptırma fiyatları ne kadar?", a: "Basit bir uygulama (birkaç ekran, üyelik ve sunucu yok) 60.000 ₺'den, üyelik, sunucu, bildirim veya ödeme içeren bir MVP 150.000 ₺'den başlar; kapsamlı projelere teklif veriyoruz. Kesin fiyat ekran ve özellik sayısına, sunucu ihtiyacına ve entegrasyonlara göre değişir; ücretsiz ön görüşmede kapsamı netleştirip yazılı teklif veriyoruz. Fiyat hesaplama aracımızla kabaca bir bütçe de görebilirsiniz." },
     { q: "Mobil uygulama yaptırmak ne kadar sürer?", a: "Basit bir MVP 4–6 hafta, orta ölçekli bir uygulama 2–3 ay sürer. Kapsama göre ön görüşmede net bir takvim veriyoruz." },
     { q: "Uygulama hem iOS hem Android'de çalışır mı?", a: "Evet. Flutter ile tek kod tabanından her iki platforma yayın yapıyoruz; ayrı ayrı geliştirme maliyetine göre çok daha ekonomiktir." },
     { q: "App Store ve Google Play yayınını siz mi yapıyorsunuz?", a: "Evet. Başvuru, mağaza metinleri, görseller ve inceleme sürecini biz yönetiyoruz. Kendi uygulamalarımızı yayınladığımız için süreci iyi biliyoruz." },
@@ -70,9 +70,17 @@ export const mobileTR: ServiceContent = {
     {
       h: "Mobil uygulama yaptırma fiyatları (2026)",
       p: [
-        "WoodstoneStudio'da mobil uygulama projeleri 150.000 ₺'den başlar. Bu tutar iOS ve Android için tek kod tabanıyla geliştirilen, yayına hazır bir ilk sürümü (MVP) kapsar; tasarım, geliştirme, test ve App Store / Google Play başvurusu dahildir.",
-        "Fiyatı asıl belirleyen, uygulamanın ne yaptığıdır. Teklif verirken şunlara bakıyoruz:",
+        "Fiyatı asıl belirleyen, uygulamanın ne yaptığıdır. Üç pakette çalışıyoruz; hepsinde iOS ve Android (tek kod tabanı), tasarım, test ve App Store / Google Play başvurusu dahildir:",
       ],
+      ul: [
+        "Basit uygulama — 60.000 ₺'den: Birkaç ekran, üyelik ve sunucu yok. Örnek: ürün kataloğu, bilgi veya rehber uygulaması, hesaplama aracı.",
+        "MVP — 150.000 ₺'den: Kullanıcı hesabı, sunucu ve veritabanı, bildirim, abonelik veya ödeme. Örnek: rezervasyon, takip, üyelikli içerik uygulaması.",
+        "Kapsamlı uygulama — teklifle: Yönetim paneli, birden fazla kullanıcı rolü, gerçek zamanlı özellikler, çok sayıda entegrasyon.",
+      ],
+    },
+    {
+      h: "Fiyatı neler etkiler?",
+      p: ["Paket içinde kesin fiyatı şunlar belirler:"],
       ul: [
         "Ekran ve özellik sayısı: Her ekran tasarım, geliştirme ve test demektir.",
         "Sunucu tarafı: Kullanıcı hesabı, veri saklama, bildirim veya ödeme varsa arka uç (backend) gerekir; bu, bütçenin en büyük kalemlerinden biridir.",

@@ -28,7 +28,7 @@ export const BASE: Record<Locale, Record<ProjectKey, Range>> = {
     corporate: { min: 30000, max: 50000 },
     ecommerce: { min: 50000, max: 100000 },
     booking: { min: 20000, max: 35000 },
-    mobile: { min: 150000, max: 300000 },
+    mobile: { min: 60000, max: 300000 }, // basit uygulama 60k; üyelik+sunucu içeren MVP 150k
     saas: { min: 200000, max: 400000 },
   },
   en: {

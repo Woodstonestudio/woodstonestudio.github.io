@@ -31,7 +31,7 @@ const T = {
       corporate: { name: "Kurumsal web sitesi", desc: "Hakkımızda, hizmetler, iletişim…" },
       ecommerce: { name: "E-ticaret sitesi", desc: "Ürün, sepet, ödeme" },
       booking: { name: "Salon web paketi", desc: "Online randevu + Google + mini site" },
-      mobile: { name: "Mobil uygulama (MVP)", desc: "iOS + Android, ilk sürüm" },
+      mobile: { name: "Mobil uygulama", desc: "iOS + Android · basit uygulamadan MVP'ye" },
       saas: { name: "SaaS / web uygulaması (MVP)", desc: "Üyelik, panel, ödeme" },
     } as Record<ProjectKey, { name: string; desc: string }>,
     pages: { "1-5": "1–5", "6-10": "6–10", "11-20": "11–20", "20+": "20+" } as Record<string, string>,

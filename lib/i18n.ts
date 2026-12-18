@@ -153,7 +153,7 @@ export const trSections = {
     pricing: {
       title: "Başlangıç fiyatları",
       items: [
-        { name: "Mobil uygulama", desc: "Fikirden mağazaya, yayına hazır mobil ürünler", from: "150.000 ₺'den başlar", href: "/mobil-uygulama" },
+        { name: "Mobil uygulama", desc: "Fikirden mağazaya, yayına hazır mobil ürünler", from: "60.000 ₺'den başlar", href: "/mobil-uygulama" },
         { name: "SaaS & MVP", desc: "Konseptten MVP'ye ürün tasarımı ve geliştirme", from: "200.000 ₺'den başlar", href: "/saas-gelistirme" },
         { name: "Web sitesi", desc: "İşinize göre kurgulanmış, amaca özel siteler", from: "15.000 ₺'den başlar", href: "/web-tasarim" },
         { name: "E-ticaret", desc: "Büyümeye hazır, ölçeklenebilir online mağazalar", from: "50.000 ₺'den başlar", href: "/e-ticaret" },
