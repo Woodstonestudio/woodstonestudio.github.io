@@ -77,6 +77,7 @@ export function buildLlmsTxt(): string {
   L.push(`- [Web design in Izmir, Turkey (Turkish page)](${BASE}/izmir-web-tasarim): websites, e-commerce, online booking and SEO for businesses in Izmir, with published starting prices.`);
   L.push(`- [Website prices in Albania (Albanian page)](${BASE}/sq/dizajn-web): how much a website, online store, booking system or mobile app costs with WoodstoneStudio in Albania, in EUR, with timelines and annual costs.`);
   L.push(`- [Website prices in Serbia (Serbian page)](${BASE}/sr/izrada-sajta): how much a website, online store, booking system or mobile app costs with WoodstoneStudio in Serbia, in EUR, with timelines and annual costs. The team lives in Serbia.`);
+  L.push(`- [Website prices in North Macedonia (Macedonian page)](${BASE}/mk/izrabotka-na-veb-strana): how much a website, online store, booking system or mobile app costs with WoodstoneStudio in North Macedonia, in EUR, with timelines and annual costs.`);
   L.push("");
   L.push("## Tools and key pages", "");
   for (const t of TOOLS) L.push(`- [${t.name}](${BASE}${t.en}) · [Türkçe](${BASE}${t.tr})`);

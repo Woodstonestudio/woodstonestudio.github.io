@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Yalnızca Arnavutça: Arnavutluk fiyat sayfası
   entries.push({ url: BASE + "/sq/dizajn-web", lastModified: "2026-11-07", changeFrequency: "monthly", priority: 0.9 });
   entries.push({ url: BASE + "/sr/izrada-sajta", lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.9 });
+  entries.push({ url: BASE + "/mk/izrabotka-na-veb-strana", lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.9 });
 
   // Blog yazıları: yalnızca yayınlandıkları dillerde listelenir
   for (const p of posts) {

@@ -53,6 +53,9 @@ export function Footer({ t = trSections.footer }: { t?: SectionsDict["footer"] }
           <a href="/sr/izrada-sajta" hrefLang="sr" lang="sr" className="text-sm text-gray-warm transition-colors hover:text-bone">
             Srbija · Cene
           </a>
+          <a href="/mk/izrabotka-na-veb-strana" hrefLang="mk" lang="mk" className="text-sm text-gray-warm transition-colors hover:text-bone">
+            Македонија · Цени
+          </a>
         </address>
 
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-line pt-8">
