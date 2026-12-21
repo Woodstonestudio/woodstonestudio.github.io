@@ -210,6 +210,13 @@ export default function Page() {
             ))}
           </dl>
 
+          <p className="mt-12 text-[14px] leading-[1.7] text-gray-warm">
+            <span className="text-bone-dim">Na latinica:</span> Kolku čini izrabotka na veb strana vo Makedonija? Kaj WoodstoneStudio
+            prezentaciska veb strana čini {range("landing")}, delovna veb strana {range("corporate")}, onlajn prodavnica{" "}
+            {range("ecommerce")}, a onlajn zakažuvanje {range("booking")}. Mobilni aplikacii od {eur(SR_BASE.mobile.min)}. Pišete ni
+            na info@woodstonestudio.com ili na Instagram.
+          </p>
+
           <div className="mt-16 rounded-3xl border border-line bg-surface/60 p-6 sm:p-8">
             <p className="text-xl font-light text-bone">Сакате понуда за вашата веб страна?</p>
             <p className="mt-3 text-[16px] leading-[1.7] text-gray-warm">
