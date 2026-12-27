@@ -19,7 +19,7 @@ const SITE_UPDATED = posts
 export const metadata: Metadata = {
   metadataBase: new URL("https://woodstonestudio.com"),
   title: {
-    default: "WoodstoneStudio — Fikrinizi ürüne, işinizi dijitale taşıyoruz",
+    default: "Web Tasarım ve Mobil Uygulama | WoodstoneStudio",
     template: "%s — WoodstoneStudio",
   },
   description:
